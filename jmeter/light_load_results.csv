@@ -1,0 +1,901 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1784594071741,234,1 POST login,200,OK,Assn_3 Light Load Test 1-1,text,true,,580,265,1,1,http://localhost:4000/api/auth/login,232,0,12
+1784594072504,160,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-1,text,true,,455841,408,1,1,http://localhost:4000/api/tasks?courseId=c_lt_01,147,0,0
+1784594073166,131,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-1,text,true,,4555848,391,1,1,http://localhost:4000/api/tasks,125,0,0
+1784594073803,5,4 GET courses,200,OK,Assn_3 Light Load Test 1-1,text,true,,1355,393,1,1,http://localhost:4000/api/courses,5,0,0
+1784594074678,146,1 POST login,200,OK,Assn_3 Light Load Test 1-2,text,true,,580,265,2,2,http://localhost:4000/api/auth/login,146,0,0
+1784594074322,298,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-1,text,true,,227882,1588,2,2,http://localhost:4173/,11,0,4
+1784594074322,11,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-1,text,true,,699,382,2,2,http://localhost:4173/,11,0,4
+1784594074500,64,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-1,text,true,,9791,393,2,2,http://localhost:4173/favicon.svg,64,0,0
+1784594074567,43,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-1,text,true,,209282,406,2,2,http://localhost:4173/assets/index-KCpxvetg.js,14,0,0
+1784594074610,10,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-1,text,true,,8110,407,2,2,http://localhost:4173/assets/index-Czwtuh8k.css,10,0,0
+1784594075328,112,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-2,text,true,,455841,408,2,2,http://localhost:4000/api/tasks?courseId=c_lt_01,23,0,0
+1784594075618,66,1 POST login,200,OK,Assn_3 Light Load Test 1-1,text,true,,580,466,2,2,http://localhost:4000/api/auth/login,66,0,0
+1784594075944,130,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-2,text,true,,4555848,391,2,2,http://localhost:4000/api/tasks,119,0,0
+1784594076189,26,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-1,text,true,,455841,408,2,2,http://localhost:4000/api/tasks?courseId=c_lt_01,18,0,0
+1784594076582,10,4 GET courses,200,OK,Assn_3 Light Load Test 1-2,text,true,,1355,393,2,2,http://localhost:4000/api/courses,10,0,0
+1784594076720,111,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-1,text,true,,4555848,391,2,2,http://localhost:4000/api/tasks,106,0,0
+1784594077100,22,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-2,text,true,,227882,1588,2,2,http://localhost:4173/,10,0,1
+1784594077100,10,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-2,text,true,,699,382,2,2,http://localhost:4173/,10,0,1
+1784594077112,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-2,text,true,,9791,393,2,2,http://localhost:4173/favicon.svg,2,0,0
+1784594077114,6,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-2,text,true,,209282,406,2,2,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594077120,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-2,text,true,,8110,407,2,2,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594077337,11,4 GET courses,200,OK,Assn_3 Light Load Test 1-1,text,true,,1355,393,3,3,http://localhost:4000/api/courses,11,0,0
+1784594077626,80,1 POST login,200,OK,Assn_3 Light Load Test 1-2,text,true,,580,466,3,3,http://localhost:4000/api/auth/login,80,0,0
+1784594077673,92,1 POST login,200,OK,Assn_3 Light Load Test 1-3,text,true,,580,265,3,3,http://localhost:4000/api/auth/login,92,0,1
+1784594077854,15,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-1,text,true,,227882,1588,3,3,http://localhost:4173/,2,0,0
+1784594077854,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-1,text,true,,699,382,3,3,http://localhost:4173/,2,0,0
+1784594077856,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-1,text,true,,9791,393,3,3,http://localhost:4173/favicon.svg,1,0,0
+1784594077858,10,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-1,text,true,,209282,406,3,3,http://localhost:4173/assets/index-KCpxvetg.js,8,0,0
+1784594077868,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-1,text,true,,8110,407,3,3,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594078208,38,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-2,text,true,,455841,408,3,3,http://localhost:4000/api/tasks?courseId=c_lt_01,33,0,0
+1784594078271,27,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-3,text,true,,455841,408,3,3,http://localhost:4000/api/tasks?courseId=c_lt_01,22,0,0
+1784594078375,84,1 POST login,200,OK,Assn_3 Light Load Test 1-1,text,true,,580,466,3,3,http://localhost:4000/api/auth/login,84,0,0
+1784594078753,116,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-2,text,true,,4555848,391,3,3,http://localhost:4000/api/tasks,110,0,0
+1784594078803,142,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-3,text,true,,4555848,391,3,3,http://localhost:4000/api/tasks,135,0,0
+1784594078964,17,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-1,text,true,,455841,408,3,3,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594079375,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-2,text,true,,1355,393,3,3,http://localhost:4000/api/courses,7,0,0
+1784594079450,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-3,text,true,,1355,393,3,3,http://localhost:4000/api/courses,7,0,0
+1784594079486,114,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-1,text,true,,4555848,391,3,3,http://localhost:4000/api/tasks,106,0,0
+1784594079885,25,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-2,text,true,,227882,1588,3,3,http://localhost:4173/,5,0,0
+1784594079885,5,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-2,text,true,,699,382,3,3,http://localhost:4173/,5,0,0
+1784594079893,5,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-2,text,true,,9791,393,3,3,http://localhost:4173/favicon.svg,4,0,0
+1784594079898,10,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-2,text,true,,209282,406,3,3,http://localhost:4173/assets/index-KCpxvetg.js,6,0,0
+1784594079908,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-2,text,true,,8110,407,3,3,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594079966,12,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-3,text,true,,227882,1588,3,3,http://localhost:4173/,4,0,2
+1784594079966,4,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-3,text,true,,699,382,3,3,http://localhost:4173/,4,0,2
+1784594079970,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-3,text,true,,9791,393,3,3,http://localhost:4173/favicon.svg,2,0,0
+1784594079972,5,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-3,text,true,,209282,406,3,3,http://localhost:4173/assets/index-KCpxvetg.js,2,0,0
+1784594079977,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-3,text,true,,8110,407,3,3,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594080106,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-1,text,true,,1355,393,3,3,http://localhost:4000/api/courses,7,0,0
+1784594080416,77,1 POST login,200,OK,Assn_3 Light Load Test 1-2,text,true,,580,466,4,4,http://localhost:4000/api/auth/login,77,0,0
+1784594080484,65,1 POST login,200,OK,Assn_3 Light Load Test 1-3,text,true,,580,466,4,4,http://localhost:4000/api/auth/login,65,0,0
+1784594080620,9,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-1,text,true,,227882,1588,4,4,http://localhost:4173/,1,0,0
+1784594080620,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-1,text,true,,699,382,4,4,http://localhost:4173/,1,0,0
+1784594080621,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-1,text,true,,9791,393,4,4,http://localhost:4173/favicon.svg,1,0,0
+1784594080623,3,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-1,text,true,,209282,406,4,4,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594080626,3,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-1,text,true,,8110,407,4,4,http://localhost:4173/assets/index-Czwtuh8k.css,3,0,0
+1784594080667,70,1 POST login,200,OK,Assn_3 Light Load Test 1-4,text,true,,580,265,4,4,http://localhost:4000/api/auth/login,70,0,1
+1784594080999,40,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-2,text,true,,455841,408,4,4,http://localhost:4000/api/tasks?courseId=c_lt_01,33,0,0
+1784594081050,20,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-3,text,true,,455841,408,4,4,http://localhost:4000/api/tasks?courseId=c_lt_01,18,0,0
+1784594081134,79,1 POST login,200,OK,Assn_3 Light Load Test 1-1,text,true,,580,466,4,4,http://localhost:4000/api/auth/login,79,0,0
+1784594081242,18,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-4,text,true,,455841,408,4,4,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594081542,116,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-2,text,true,,4555848,391,4,4,http://localhost:4000/api/tasks,105,0,0
+1784594081571,152,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-3,text,true,,4555848,391,4,4,http://localhost:4000/api/tasks,146,0,0
+1784594081719,17,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-1,text,true,,455841,408,4,4,http://localhost:4000/api/tasks?courseId=c_lt_01,13,0,0
+1784594081765,84,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-4,text,true,,4555848,391,4,4,http://localhost:4000/api/tasks,79,0,0
+1784594082164,10,4 GET courses,200,OK,Assn_3 Light Load Test 1-2,text,true,,1355,393,4,4,http://localhost:4000/api/courses,9,0,0
+1784594082229,10,4 GET courses,200,OK,Assn_3 Light Load Test 1-3,text,true,,1355,393,4,4,http://localhost:4000/api/courses,10,0,0
+1784594082242,112,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-1,text,true,,4555848,391,4,4,http://localhost:4000/api/tasks,106,0,0
+1784594082355,3,4 GET courses,200,OK,Assn_3 Light Load Test 1-4,text,true,,1355,393,4,4,http://localhost:4000/api/courses,3,0,0
+1784594082680,18,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-2,text,true,,227882,1588,4,4,http://localhost:4173/,4,0,0
+1784594082680,4,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-2,text,true,,699,382,4,4,http://localhost:4173/,4,0,0
+1784594082686,3,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-2,text,true,,9791,393,4,4,http://localhost:4173/favicon.svg,3,0,0
+1784594082689,6,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-2,text,true,,209282,406,4,4,http://localhost:4173/assets/index-KCpxvetg.js,2,0,0
+1784594082695,3,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-2,text,true,,8110,407,4,4,http://localhost:4173/assets/index-Czwtuh8k.css,3,0,0
+1784594082745,20,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-3,text,true,,227882,1588,4,4,http://localhost:4173/,3,0,0
+1784594082745,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-3,text,true,,699,382,4,4,http://localhost:4173/,3,0,0
+1784594082749,9,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-3,text,true,,9791,393,4,4,http://localhost:4173/favicon.svg,9,0,0
+1784594082758,5,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-3,text,true,,209282,406,4,4,http://localhost:4173/assets/index-KCpxvetg.js,3,0,0
+1784594082763,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-3,text,true,,8110,407,4,4,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594082860,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-1,text,true,,1355,393,4,4,http://localhost:4000/api/courses,7,0,0
+1784594082865,14,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-4,text,true,,227882,1588,4,4,http://localhost:4173/,3,0,1
+1784594082865,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-4,text,true,,699,382,4,4,http://localhost:4173/,3,0,1
+1784594082869,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-4,text,true,,9791,393,4,4,http://localhost:4173/favicon.svg,2,0,0
+1784594082871,6,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-4,text,true,,209282,406,4,4,http://localhost:4173/assets/index-KCpxvetg.js,3,0,0
+1784594082878,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-4,text,true,,8110,407,4,4,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594083205,90,1 POST login,200,OK,Assn_3 Light Load Test 1-2,text,true,,580,466,5,5,http://localhost:4000/api/auth/login,90,0,0
+1784594083270,83,1 POST login,200,OK,Assn_3 Light Load Test 1-3,text,true,,580,466,5,5,http://localhost:4000/api/auth/login,83,0,0
+1784594083370,7,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-1,text,true,,227882,1588,5,5,http://localhost:4173/,1,0,0
+1784594083370,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-1,text,true,,699,382,5,5,http://localhost:4173/,1,0,0
+1784594083372,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-1,text,true,,9791,393,5,5,http://localhost:4173/favicon.svg,1,0,0
+1784594083373,4,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-1,text,true,,209282,406,5,5,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594083377,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-1,text,true,,8110,407,5,5,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594083384,59,1 POST login,200,OK,Assn_3 Light Load Test 1-4,text,true,,580,466,5,5,http://localhost:4000/api/auth/login,59,0,0
+1784594083676,91,1 POST login,200,OK,Assn_3 Light Load Test 1-5,text,true,,580,265,5,5,http://localhost:4000/api/auth/login,91,0,3
+1784594083801,16,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-2,text,true,,455841,408,5,5,http://localhost:4000/api/tasks?courseId=c_lt_01,13,0,0
+1784594083858,17,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-3,text,true,,455841,408,5,5,http://localhost:4000/api/tasks?courseId=c_lt_01,15,0,0
+1784594083882,66,1 POST login,200,OK,Assn_3 Light Load Test 1-1,text,true,,580,466,5,5,http://localhost:4000/api/auth/login,66,0,0
+1784594083948,16,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-4,text,true,,455841,408,5,5,http://localhost:4000/api/tasks?courseId=c_lt_01,13,0,0
+1784594084273,39,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-5,text,true,,455841,408,5,5,http://localhost:4000/api/tasks?courseId=c_lt_01,31,0,0
+1784594084320,91,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-2,text,true,,4555848,391,5,5,http://localhost:4000/api/tasks,86,0,0
+1784594084380,124,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-3,text,true,,4555848,391,5,5,http://localhost:4000/api/tasks,98,0,0
+1784594084454,62,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-1,text,true,,455841,408,5,5,http://localhost:4000/api/tasks?courseId=c_lt_01,54,0,0
+1784594084469,162,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-4,text,true,,4555848,391,5,5,http://localhost:4000/api/tasks,157,0,0
+1784594084916,10,4 GET courses,200,OK,Assn_3 Light Load Test 1-2,text,true,,1355,393,5,5,http://localhost:4000/api/courses,10,0,0
+1784594084818,112,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-5,text,true,,4555848,391,5,5,http://localhost:4000/api/tasks,105,0,0
+1784594085010,4,4 GET courses,200,OK,Assn_3 Light Load Test 1-3,text,true,,1355,393,5,5,http://localhost:4000/api/courses,4,0,0
+1784594085020,86,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-1,text,true,,4555848,391,5,5,http://localhost:4000/api/tasks,80,0,0
+1784594085136,4,4 GET courses,200,OK,Assn_3 Light Load Test 1-4,text,true,,1355,393,5,5,http://localhost:4000/api/courses,4,0,0
+1784594085435,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-5,text,true,,1355,393,5,5,http://localhost:4000/api/courses,7,0,0
+1784594085431,22,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-2,text,true,,227882,1588,5,5,http://localhost:4173/,7,0,0
+1784594085431,7,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-2,text,true,,699,382,5,5,http://localhost:4173/,7,0,0
+1784594085440,3,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-2,text,true,,9791,393,5,5,http://localhost:4173/favicon.svg,2,0,0
+1784594085443,9,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-2,text,true,,209282,406,5,5,http://localhost:4173/assets/index-KCpxvetg.js,3,0,0
+1784594085452,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-2,text,true,,8110,407,5,5,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594085519,11,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-3,text,true,,227882,1588,5,5,http://localhost:4173/,2,0,0
+1784594085519,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-3,text,true,,699,382,5,5,http://localhost:4173/,2,0,0
+1784594085522,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-3,text,true,,9791,393,5,5,http://localhost:4173/favicon.svg,2,0,0
+1784594085524,6,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-3,text,true,,209282,406,5,5,http://localhost:4173/assets/index-KCpxvetg.js,2,0,0
+1784594085530,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-3,text,true,,8110,407,5,5,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594085612,3,4 GET courses,200,OK,Assn_3 Light Load Test 1-1,text,true,,1355,393,5,5,http://localhost:4000/api/courses,3,0,0
+1784594085643,9,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-4,text,true,,227882,1588,5,5,http://localhost:4173/,2,0,0
+1784594085643,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-4,text,true,,699,382,5,5,http://localhost:4173/,2,0,0
+1784594085645,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-4,text,true,,9791,393,5,5,http://localhost:4173/favicon.svg,2,0,0
+1784594085647,3,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-4,text,true,,209282,406,5,5,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594085651,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-4,text,true,,8110,407,5,5,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594085952,21,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-5,text,true,,227882,1588,5,5,http://localhost:4173/,7,0,4
+1784594085952,7,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-5,text,true,,699,382,5,5,http://localhost:4173/,7,0,4
+1784594085960,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-5,text,true,,9791,393,5,5,http://localhost:4173/favicon.svg,2,0,0
+1784594085963,9,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-5,text,true,,209282,406,5,5,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594085972,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-5,text,true,,8110,407,5,5,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594085960,79,1 POST login,200,OK,Assn_3 Light Load Test 1-2,text,true,,580,466,5,5,http://localhost:4000/api/auth/login,79,0,0
+1784594086036,61,1 POST login,200,OK,Assn_3 Light Load Test 1-3,text,true,,580,466,5,5,http://localhost:4000/api/auth/login,61,0,0
+1784594086120,7,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-1,text,true,,227882,1588,5,5,http://localhost:4173/,1,0,0
+1784594086120,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-1,text,true,,699,382,5,5,http://localhost:4173/,1,0,0
+1784594086121,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-1,text,true,,9791,393,5,5,http://localhost:4173/favicon.svg,1,0,0
+1784594086122,5,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-1,text,true,,209282,406,5,5,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594086127,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-1,text,true,,8110,407,5,5,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594086153,61,1 POST login,200,OK,Assn_3 Light Load Test 1-4,text,true,,580,466,6,6,http://localhost:4000/api/auth/login,61,0,0
+1784594086479,73,1 POST login,200,OK,Assn_3 Light Load Test 1-5,text,true,,580,466,6,6,http://localhost:4000/api/auth/login,73,0,0
+1784594086542,43,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-2,text,true,,455841,408,6,6,http://localhost:4000/api/tasks?courseId=c_lt_01,38,0,0
+1784594086603,15,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-3,text,true,,455841,408,6,6,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594086633,61,1 POST login,200,OK,Assn_3 Light Load Test 1-1,text,true,,580,466,6,6,http://localhost:4000/api/auth/login,61,0,0
+1784594086673,81,1 POST login,200,OK,Assn_3 Light Load Test 1-6,text,true,,580,265,6,6,http://localhost:4000/api/auth/login,81,0,0
+1784594086720,51,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-4,text,true,,455841,408,6,6,http://localhost:4000/api/tasks?courseId=c_lt_01,50,0,0
+1784594087053,23,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-5,text,true,,455841,408,6,6,http://localhost:4000/api/tasks?courseId=c_lt_01,18,0,0
+1784594087090,128,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-2,text,true,,4555848,391,6,6,http://localhost:4000/api/tasks,124,0,0
+1784594087195,51,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-1,text,true,,455841,408,6,6,http://localhost:4000/api/tasks?courseId=c_lt_01,46,0,0
+1784594087259,67,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-6,text,true,,455841,408,6,6,http://localhost:4000/api/tasks?courseId=c_lt_01,66,0,0
+1784594087124,206,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-3,text,true,,4555848,391,6,6,http://localhost:4000/api/tasks,181,0,0
+1784594087276,149,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-4,text,true,,4555848,391,6,6,http://localhost:4000/api/tasks,139,0,0
+1784594087582,105,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-5,text,true,,4555848,391,6,6,http://localhost:4000/api/tasks,93,0,0
+1784594087719,4,4 GET courses,200,OK,Assn_3 Light Load Test 1-2,text,true,,1355,393,6,6,http://localhost:4000/api/courses,4,0,0
+1784594087752,79,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-1,text,true,,4555848,391,6,6,http://localhost:4000/api/tasks,74,0,0
+1784594087832,4,4 GET courses,200,OK,Assn_3 Light Load Test 1-3,text,true,,1355,393,6,6,http://localhost:4000/api/courses,4,0,0
+1784594087832,85,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-6,text,true,,4555848,391,6,6,http://localhost:4000/api/tasks,79,0,0
+1784594087931,3,4 GET courses,200,OK,Assn_3 Light Load Test 1-4,text,true,,1355,393,6,6,http://localhost:4000/api/courses,3,0,0
+1784594088193,10,4 GET courses,200,OK,Assn_3 Light Load Test 1-5,text,true,,1355,393,6,6,http://localhost:4000/api/courses,10,0,0
+1784594088224,28,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-2,text,true,,227882,1588,6,6,http://localhost:4173/,13,0,0
+1784594088224,14,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-2,text,true,,699,382,6,6,http://localhost:4173/,13,0,0
+1784594088242,3,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-2,text,true,,9791,393,6,6,http://localhost:4173/favicon.svg,3,0,0
+1784594088246,4,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-2,text,true,,209282,406,6,6,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594088250,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-2,text,true,,8110,407,6,6,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594088337,6,4 GET courses,200,OK,Assn_3 Light Load Test 1-1,text,true,,1355,393,6,6,http://localhost:4000/api/courses,6,0,0
+1784594088341,22,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-3,text,true,,227882,1588,6,6,http://localhost:4173/,3,0,0
+1784594088341,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-3,text,true,,699,382,6,6,http://localhost:4173/,3,0,0
+1784594088345,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-3,text,true,,9791,393,6,6,http://localhost:4173/favicon.svg,2,0,0
+1784594088347,15,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-3,text,true,,209282,406,6,6,http://localhost:4173/assets/index-KCpxvetg.js,2,0,0
+1784594088362,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-3,text,true,,8110,407,6,6,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594088423,9,4 GET courses,200,OK,Assn_3 Light Load Test 1-6,text,true,,1355,393,6,6,http://localhost:4000/api/courses,9,0,0
+1784594088439,11,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-4,text,true,,227882,1588,6,6,http://localhost:4173/,3,0,0
+1784594088439,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-4,text,true,,699,382,6,6,http://localhost:4173/,3,0,0
+1784594088442,3,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-4,text,true,,9791,393,6,6,http://localhost:4173/favicon.svg,3,0,0
+1784594088445,4,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-4,text,true,,209282,406,6,6,http://localhost:4173/assets/index-KCpxvetg.js,2,0,0
+1784594088449,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-4,text,true,,8110,407,6,6,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594088709,20,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-5,text,true,,227882,1588,6,6,http://localhost:4173/,3,0,0
+1784594088709,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-5,text,true,,699,382,6,6,http://localhost:4173/,3,0,0
+1784594088714,4,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-5,text,true,,9791,393,6,6,http://localhost:4173/favicon.svg,4,0,0
+1784594088719,8,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-5,text,true,,209282,406,6,6,http://localhost:4173/assets/index-KCpxvetg.js,5,0,0
+1784594088727,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-5,text,true,,8110,407,6,6,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594088758,87,1 POST login,200,OK,Assn_3 Light Load Test 1-2,text,true,,580,466,6,6,http://localhost:4000/api/auth/login,87,0,0
+1784594088849,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-1,text,true,,227882,1588,6,6,http://localhost:4173/,0,0,0
+1784594088849,0,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-1,text,true,,699,382,6,6,http://localhost:4173/,0,0,0
+1784594088849,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-1,text,true,,9791,393,6,6,http://localhost:4173/favicon.svg,1,0,0
+1784594088850,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-1,text,true,,209282,406,6,6,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594088852,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-1,text,true,,8110,407,6,6,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594088868,60,1 POST login,200,OK,Assn_3 Light Load Test 1-3,text,true,,580,466,6,6,http://localhost:4000/api/auth/login,60,0,0
+1784594088939,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-6,text,true,,227882,1588,6,6,http://localhost:4173/,2,0,1
+1784594088939,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-6,text,true,,699,382,6,6,http://localhost:4173/,2,0,1
+1784594088941,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-6,text,true,,9791,393,6,6,http://localhost:4173/favicon.svg,0,0,0
+1784594088942,0,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-6,text,true,,209282,406,6,6,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594088942,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-6,text,true,,8110,407,6,6,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594088955,57,1 POST login,200,OK,Assn_3 Light Load Test 1-4,text,true,,580,466,6,6,http://localhost:4000/api/auth/login,57,0,0
+1784594089235,89,1 POST login,200,OK,Assn_3 Light Load Test 1-5,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,89,0,0
+1784594089358,60,1 POST login,200,OK,Assn_3 Light Load Test 1-1,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,60,0,0
+1784594089351,73,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-2,text,true,,455841,408,7,7,http://localhost:4000/api/tasks?courseId=c_lt_01,73,0,0
+1784594089431,12,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-3,text,true,,455841,408,7,7,http://localhost:4000/api/tasks?courseId=c_lt_01,12,0,0
+1784594089448,56,1 POST login,200,OK,Assn_3 Light Load Test 1-6,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,56,0,0
+1784594089517,14,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-4,text,true,,455841,408,7,7,http://localhost:4000/api/tasks?courseId=c_lt_01,12,0,0
+1784594089673,79,1 POST login,200,OK,Assn_3 Light Load Test 1-7,text,true,,580,265,7,7,http://localhost:4000/api/auth/login,79,0,1
+1784594089829,15,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-5,text,true,,455841,408,7,7,http://localhost:4000/api/tasks?courseId=c_lt_01,15,0,0
+1784594089923,19,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-1,text,true,,455841,408,7,7,http://localhost:4000/api/tasks?courseId=c_lt_01,19,0,0
+1784594089924,100,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-2,text,true,,4555848,391,7,7,http://localhost:4000/api/tasks,91,0,0
+1784594090010,20,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-6,text,true,,455841,408,7,7,http://localhost:4000/api/tasks?courseId=c_lt_01,19,0,0
+1784594089947,148,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-3,text,true,,4555848,391,7,7,http://localhost:4000/api/tasks,143,0,0
+1784594090032,132,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-4,text,true,,4555848,391,7,7,http://localhost:4000/api/tasks,124,0,0
+1784594090257,14,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-7,text,true,,455841,408,7,7,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594090346,97,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-5,text,true,,4555848,391,7,7,http://localhost:4000/api/tasks,87,0,0
+1784594090447,75,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-1,text,true,,4555848,391,7,7,http://localhost:4000/api/tasks,69,0,0
+1784594090530,3,4 GET courses,200,OK,Assn_3 Light Load Test 1-2,text,true,,1355,393,7,7,http://localhost:4000/api/courses,3,0,0
+1784594090601,8,4 GET courses,200,OK,Assn_3 Light Load Test 1-3,text,true,,1355,393,7,7,http://localhost:4000/api/courses,8,0,0
+1784594090534,81,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-6,text,true,,4555848,391,7,7,http://localhost:4000/api/tasks,73,0,0
+1784594090665,3,4 GET courses,200,OK,Assn_3 Light Load Test 1-4,text,true,,1355,393,7,7,http://localhost:4000/api/courses,3,0,0
+1784594090777,118,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-7,text,true,,4555848,391,7,7,http://localhost:4000/api/tasks,105,0,0
+1784594090949,5,4 GET courses,200,OK,Assn_3 Light Load Test 1-5,text,true,,1355,393,7,7,http://localhost:4000/api/courses,5,0,0
+1784594091026,3,4 GET courses,200,OK,Assn_3 Light Load Test 1-1,text,true,,1355,393,7,7,http://localhost:4000/api/courses,3,0,0
+1784594091038,10,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-2,text,true,,227882,1588,7,7,http://localhost:4173/,5,0,0
+1784594091038,5,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-2,text,true,,699,382,7,7,http://localhost:4173/,5,0,0
+1784594091044,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-2,text,true,,9791,393,7,7,http://localhost:4173/favicon.svg,1,0,0
+1784594091045,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-2,text,true,,209282,406,7,7,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594091047,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-2,text,true,,8110,407,7,7,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594091116,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-6,text,true,,1355,393,7,7,http://localhost:4000/api/courses,2,0,0
+1784594091115,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-3,text,true,,227882,1588,7,7,http://localhost:4173/,1,0,0
+1784594091115,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-3,text,true,,699,382,7,7,http://localhost:4173/,1,0,0
+1784594091116,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-3,text,true,,9791,393,7,7,http://localhost:4173/favicon.svg,1,0,0
+1784594091117,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-3,text,true,,209282,406,7,7,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594091118,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-3,text,true,,8110,407,7,7,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594091168,6,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-4,text,true,,227882,1588,7,7,http://localhost:4173/,3,0,0
+1784594091168,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-4,text,true,,699,382,7,7,http://localhost:4173/,3,0,0
+1784594091171,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-4,text,true,,9791,393,7,7,http://localhost:4173/favicon.svg,2,0,0
+1784594091173,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-4,text,true,,209282,406,7,7,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594091174,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-4,text,true,,8110,407,7,7,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594091401,4,4 GET courses,200,OK,Assn_3 Light Load Test 1-7,text,true,,1355,393,7,7,http://localhost:4000/api/courses,4,0,0
+1784594091459,7,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-5,text,true,,227882,1588,7,7,http://localhost:4173/,3,0,0
+1784594091459,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-5,text,true,,699,382,7,7,http://localhost:4173/,3,0,0
+1784594091463,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-5,text,true,,9791,393,7,7,http://localhost:4173/favicon.svg,1,0,0
+1784594091464,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-5,text,true,,209282,406,7,7,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594091466,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-5,text,true,,8110,407,7,7,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594091535,21,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-1,text,true,,227882,1588,7,7,http://localhost:4173/,2,0,0
+1784594091535,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-1,text,true,,699,382,7,7,http://localhost:4173/,2,0,0
+1784594091537,3,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-1,text,true,,9791,393,7,7,http://localhost:4173/favicon.svg,2,0,0
+1784594091540,14,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-1,text,true,,209282,406,7,7,http://localhost:4173/assets/index-KCpxvetg.js,2,0,0
+1784594091555,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-1,text,true,,8110,407,7,7,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594091555,63,1 POST login,200,OK,Assn_3 Light Load Test 1-2,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,63,0,0
+1784594091624,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-6,text,true,,227882,1588,7,7,http://localhost:4173/,0,0,0
+1784594091624,0,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-6,text,true,,699,382,7,7,http://localhost:4173/,0,0,0
+1784594091625,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-6,text,true,,9791,393,7,7,http://localhost:4173/favicon.svg,0,0,0
+1784594091625,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-6,text,true,,209282,406,7,7,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594091627,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-6,text,true,,8110,407,7,7,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594091624,67,1 POST login,200,OK,Assn_3 Light Load Test 1-3,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,67,0,0
+1784594091679,74,1 POST login,200,OK,Assn_3 Light Load Test 1-4,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,74,0,0
+1784594091912,4,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-7,text,true,,227882,1588,7,7,http://localhost:4173/,1,0,1
+1784594091912,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-7,text,true,,699,382,7,7,http://localhost:4173/,1,0,1
+1784594091914,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-7,text,true,,9791,393,7,7,http://localhost:4173/favicon.svg,0,0,0
+1784594091914,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-7,text,true,,209282,406,7,7,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594091915,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-7,text,true,,8110,407,7,7,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594091970,73,1 POST login,200,OK,Assn_3 Light Load Test 1-5,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,73,0,0
+1784594092062,76,1 POST login,200,OK,Assn_3 Light Load Test 1-1,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,76,0,0
+1784594092132,83,1 POST login,200,OK,Assn_3 Light Load Test 1-6,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,83,0,0
+1784594092120,103,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-2,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,103,0,0
+1784594092196,39,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-3,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,39,0,0
+1784594092258,13,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-4,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,12,0,0
+1784594092421,82,1 POST login,200,OK,Assn_3 Light Load Test 1-7,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,82,0,0
+1784594092549,13,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-5,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,13,0,0
+1784594092645,20,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-1,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,19,0,0
+1784594092672,71,1 POST login,200,OK,Assn_3 Light Load Test 1-8,text,true,,580,265,8,8,http://localhost:4000/api/auth/login,71,0,2
+1784594092721,37,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-6,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,37,0,0
+1784594092728,116,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-2,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,101,0,0
+1784594092772,140,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-4,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,129,0,0
+1784594092737,301,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-3,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,292,0,0
+1784594093005,43,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-7,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,43,0,0
+1784594093067,83,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-5,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,77,0,0
+1784594093171,88,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-1,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,71,0,0
+1784594093254,15,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-8,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594093350,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-2,text,true,,1355,393,8,8,http://localhost:4000/api/courses,2,0,0
+1784594093264,89,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-6,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,85,0,0
+1784594093416,1,4 GET courses,200,OK,Assn_3 Light Load Test 1-4,text,true,,1355,393,8,8,http://localhost:4000/api/courses,1,0,0
+1784594093544,18,4 GET courses,200,OK,Assn_3 Light Load Test 1-3,text,true,,1355,393,8,8,http://localhost:4000/api/courses,18,0,0
+1784594093555,96,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-7,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,91,0,0
+1784594093656,4,4 GET courses,200,OK,Assn_3 Light Load Test 1-5,text,true,,1355,393,8,8,http://localhost:4000/api/courses,4,0,0
+1784594093765,6,4 GET courses,200,OK,Assn_3 Light Load Test 1-1,text,true,,1355,393,8,8,http://localhost:4000/api/courses,6,0,0
+1784594093859,8,4 GET courses,200,OK,Assn_3 Light Load Test 1-6,text,true,,1355,393,8,8,http://localhost:4000/api/courses,8,0,0
+1784594093858,11,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-2,text,true,,227882,1588,8,8,http://localhost:4173/,7,0,0
+1784594093858,7,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-2,text,true,,699,382,8,8,http://localhost:4173/,7,0,0
+1784594093866,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-2,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,1,0,0
+1784594093867,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-2,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594093869,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-2,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594093769,101,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-8,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,91,0,0
+1784594093923,2,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-4,text,true,,227882,1588,8,8,http://localhost:4173/,0,0,0
+1784594093923,0,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-4,text,true,,699,382,8,8,http://localhost:4173/,0,0,0
+1784594093924,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-4,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,0,0,0
+1784594093924,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-4,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594093925,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-4,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594094067,8,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-3,text,true,,227882,1588,8,8,http://localhost:4173/,4,0,0
+1784594094067,4,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-3,text,true,,699,382,8,8,http://localhost:4173/,4,0,0
+1784594094071,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-3,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,1,0,0
+1784594094072,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-3,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594094074,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-3,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594094157,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-7,text,true,,1355,393,8,8,http://localhost:4000/api/courses,7,0,0
+1784594094163,8,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-5,text,true,,227882,1588,8,8,http://localhost:4173/,2,0,0
+1784594094163,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-5,text,true,,699,382,8,8,http://localhost:4173/,2,0,0
+1784594094165,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-5,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,2,0,0
+1784594094167,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-5,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594094169,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-5,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594094277,16,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-1,text,true,,227882,1588,8,8,http://localhost:4173/,4,0,0
+1784594094277,4,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-1,text,true,,699,382,8,8,http://localhost:4173/,4,0,0
+1784594094288,3,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-1,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,3,0,0
+1784594094291,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-1,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594094293,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-1,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594094373,13,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-6,text,true,,227882,1588,8,8,http://localhost:4173/,3,0,0
+1784594094373,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-6,text,true,,699,382,8,8,http://localhost:4173/,3,0,0
+1784594094376,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-6,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,2,0,0
+1784594094379,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-6,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594094381,5,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-6,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,5,0,0
+1784594094376,84,4 GET courses,200,OK,Assn_3 Light Load Test 1-8,text,true,,1355,393,8,8,http://localhost:4000/api/courses,84,0,0
+1784594094373,87,1 POST login,200,OK,Assn_3 Light Load Test 1-2,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,87,0,0
+1784594094429,89,1 POST login,200,OK,Assn_3 Light Load Test 1-4,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,89,0,0
+1784594094576,62,1 POST login,200,OK,Assn_3 Light Load Test 1-3,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,62,0,0
+1784594094669,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-7,text,true,,227882,1588,8,8,http://localhost:4173/,1,0,0
+1784594094669,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-7,text,true,,699,382,8,8,http://localhost:4173/,1,0,0
+1784594094670,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-7,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,1,0,0
+1784594094671,0,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-7,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594094671,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-7,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594094672,62,1 POST login,200,OK,Assn_3 Light Load Test 1-5,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,62,0,0
+1784594094794,64,1 POST login,200,OK,Assn_3 Light Load Test 1-1,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,64,0,0
+1784594094892,77,1 POST login,200,OK,Assn_3 Light Load Test 1-6,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,77,0,0
+1784594094967,4,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-8,text,true,,227882,1588,8,8,http://localhost:4173/,2,0,1
+1784594094967,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-8,text,true,,699,382,8,8,http://localhost:4173/,2,0,1
+1784594094970,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-8,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,0,0,0
+1784594094970,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-8,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594094971,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-8,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594094963,23,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-2,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,21,0,0
+1784594095021,14,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-4,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,13,0,0
+1784594095145,42,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-3,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,41,0,0
+1784594095175,90,1 POST login,200,OK,Assn_3 Light Load Test 1-7,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,90,0,0
+1784594095240,38,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-5,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,38,0,0
+1784594095368,24,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-1,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,23,0,0
+1784594095475,264,1 POST login,200,OK,Assn_3 Light Load Test 1-8,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,264,0,0
+1784594095475,287,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-6,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,287,0,0
+1784594095490,787,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-2,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,780,0,0
+1784594095542,804,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-4,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,796,0,0
+1784594095689,768,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-3,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,712,0,0
+1784594096246,220,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-8,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,220,0,0
+1784594095790,707,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-5,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,660,0,0
+1784594096266,280,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-6,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,275,0,0
+1784594095682,937,1 POST login,200,OK,Assn_3 Light Load Test 1-9,text,true,,580,265,9,9,http://localhost:4000/api/auth/login,937,0,0
+1784594095784,842,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-7,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,841,0,0
+1784594095897,794,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-1,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,789,0,0
+1784594096785,4,4 GET courses,200,OK,Assn_3 Light Load Test 1-2,text,true,,1355,393,9,9,http://localhost:4000/api/courses,4,0,0
+1784594096851,5,4 GET courses,200,OK,Assn_3 Light Load Test 1-4,text,true,,1355,393,9,9,http://localhost:4000/api/courses,5,0,0
+1784594096963,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-3,text,true,,1355,393,9,9,http://localhost:4000/api/courses,7,0,0
+1784594097001,78,4 GET courses,200,OK,Assn_3 Light Load Test 1-5,text,true,,1355,393,9,9,http://localhost:4000/api/courses,78,0,0
+1784594097051,28,4 GET courses,200,OK,Assn_3 Light Load Test 1-6,text,true,,1355,393,9,9,http://localhost:4000/api/courses,28,0,0
+1784594096972,123,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-8,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,104,0,0
+1784594097125,35,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-9,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594097192,15,4 GET courses,200,OK,Assn_3 Light Load Test 1-1,text,true,,1355,393,9,9,http://localhost:4000/api/courses,15,0,0
+1784594097131,88,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-7,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,73,0,0
+1784594097294,9,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-2,text,true,,227882,1588,9,9,http://localhost:4173/,4,0,0
+1784594097294,4,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-2,text,true,,699,382,9,9,http://localhost:4173/,4,0,0
+1784594097299,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-2,text,true,,9791,393,9,9,http://localhost:4173/favicon.svg,2,0,0
+1784594097301,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-2,text,true,,209282,406,9,9,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594097302,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-2,text,true,,8110,407,9,9,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594097358,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-4,text,true,,227882,1588,9,9,http://localhost:4173/,1,0,0
+1784594097358,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-4,text,true,,699,382,9,9,http://localhost:4173/,1,0,0
+1784594097359,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-4,text,true,,9791,393,9,9,http://localhost:4173/favicon.svg,0,0,0
+1784594097359,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-4,text,true,,209282,406,9,9,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594097360,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-4,text,true,,8110,407,9,9,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594097475,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-3,text,true,,227882,1588,9,9,http://localhost:4173/,1,0,0
+1784594097475,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-3,text,true,,699,382,9,9,http://localhost:4173/,1,0,0
+1784594097476,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-3,text,true,,9791,393,9,9,http://localhost:4173/favicon.svg,1,0,0
+1784594097477,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-3,text,true,,209282,406,9,9,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594097478,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-3,text,true,,8110,407,9,9,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594097582,14,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-6,text,true,,227882,1588,9,9,http://localhost:4173/,3,0,0
+1784594097582,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-6,text,true,,699,382,9,9,http://localhost:4173/,3,0,0
+1784594097585,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-6,text,true,,9791,393,9,9,http://localhost:4173/favicon.svg,2,0,0
+1784594097587,7,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-6,text,true,,209282,406,9,9,http://localhost:4173/assets/index-KCpxvetg.js,5,0,0
+1784594097594,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-6,text,true,,8110,407,9,9,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594097585,13,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-5,text,true,,227882,1588,9,9,http://localhost:4173/,2,0,0
+1784594097585,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-5,text,true,,699,382,9,9,http://localhost:4173/,2,0,0
+1784594097588,4,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-5,text,true,,9791,393,9,9,http://localhost:4173/favicon.svg,4,0,0
+1784594097592,4,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-5,text,true,,209282,406,9,9,http://localhost:4173/assets/index-KCpxvetg.js,2,0,0
+1784594097596,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-5,text,true,,8110,407,9,9,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594097597,5,4 GET courses,200,OK,Assn_3 Light Load Test 1-8,text,true,,1355,393,9,9,http://localhost:4000/api/courses,5,0,0
+1784594097709,4,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-1,text,true,,227882,1588,9,9,http://localhost:4173/,2,0,0
+1784594097709,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-1,text,true,,699,382,9,9,http://localhost:4173/,2,0,0
+1784594097711,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-1,text,true,,9791,393,9,9,http://localhost:4173/favicon.svg,1,0,0
+1784594097712,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-1,text,true,,209282,406,9,9,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594097713,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-1,text,true,,8110,407,9,9,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594097725,37,4 GET courses,200,OK,Assn_3 Light Load Test 1-7,text,true,,1355,393,9,9,http://localhost:4000/api/courses,37,0,0
+1784594097666,100,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-9,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,94,0,0
+1784594097809,63,1 POST login,200,OK,Assn_3 Light Load Test 1-2,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,63,0,0
+1784594097866,66,1 POST login,200,OK,Assn_3 Light Load Test 1-4,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,66,0,0
+1784594097981,66,1 POST login,200,OK,Assn_3 Light Load Test 1-3,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,66,0,0
+1784594098104,5,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-8,text,true,,227882,1588,9,9,http://localhost:4173/,1,0,0
+1784594098104,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-8,text,true,,699,382,9,9,http://localhost:4173/,1,0,0
+1784594098105,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-8,text,true,,9791,393,9,9,http://localhost:4173/favicon.svg,1,0,0
+1784594098106,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-8,text,true,,209282,406,9,9,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594098107,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-8,text,true,,8110,407,9,9,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594098098,67,1 POST login,200,OK,Assn_3 Light Load Test 1-6,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,67,0,0
+1784594098098,129,1 POST login,200,OK,Assn_3 Light Load Test 1-5,text,true,,580,466,10,10,http://localhost:4000/api/auth/login,129,0,0
+1784594098267,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-7,text,true,,227882,1588,10,10,http://localhost:4173/,2,0,0
+1784594098267,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-7,text,true,,699,382,10,10,http://localhost:4173/,2,0,0
+1784594098269,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-7,text,true,,9791,393,10,10,http://localhost:4173/favicon.svg,0,0,0
+1784594098270,0,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-7,text,true,,209282,406,10,10,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594098270,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-7,text,true,,8110,407,10,10,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594098218,69,1 POST login,200,OK,Assn_3 Light Load Test 1-1,text,true,,580,466,10,10,http://localhost:4000/api/auth/login,69,0,0
+1784594098271,17,4 GET courses,200,OK,Assn_3 Light Load Test 1-9,text,true,,1355,393,10,10,http://localhost:4000/api/courses,17,0,0
+1784594098376,17,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-2,text,true,,455841,408,10,10,http://localhost:4000/api/tasks?courseId=c_lt_01,17,0,0
+1784594098438,17,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-4,text,true,,455841,408,10,10,http://localhost:4000/api/tasks?courseId=c_lt_01,16,0,0
+1784594098552,34,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-3,text,true,,455841,408,10,10,http://localhost:4000/api/tasks?courseId=c_lt_01,33,0,0
+1784594098615,65,1 POST login,200,OK,Assn_3 Light Load Test 1-8,text,true,,580,466,10,10,http://localhost:4000/api/auth/login,65,0,0
+1784594098677,62,1 POST login,200,OK,Assn_3 Light Load Test 1-10,text,true,,580,265,10,10,http://localhost:4000/api/auth/login,62,0,1
+1784594098671,74,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-6,text,true,,455841,408,10,10,http://localhost:4000/api/tasks?courseId=c_lt_01,74,0,0
+1784594098732,28,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-5,text,true,,455841,408,10,10,http://localhost:4000/api/tasks?courseId=c_lt_01,27,0,0
+1784594098793,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-9,text,true,,227882,1588,10,10,http://localhost:4173/,1,0,0
+1784594098793,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-9,text,true,,699,382,10,10,http://localhost:4173/,1,0,0
+1784594098794,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-9,text,true,,9791,393,10,10,http://localhost:4173/favicon.svg,1,0,0
+1784594098795,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-9,text,true,,209282,406,10,10,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594098796,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-9,text,true,,8110,407,10,10,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594098776,60,1 POST login,200,OK,Assn_3 Light Load Test 1-7,text,true,,580,466,10,10,http://localhost:4000/api/auth/login,60,0,0
+1784594098792,57,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-1,text,true,,455841,408,10,10,http://localhost:4000/api/tasks?courseId=c_lt_01,57,0,0
+1784594098899,118,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-2,text,true,,4555848,391,10,10,http://localhost:4000/api/tasks,107,0,0
+1784594098955,130,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-4,text,true,,4555848,391,10,10,http://localhost:4000/api/tasks,125,0,0
+1784594099092,81,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-3,text,true,,4555848,391,10,10,http://localhost:4000/api/tasks,66,0,0
+1784594099186,10,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-8,text,true,,455841,408,10,10,http://localhost:4000/api/tasks?courseId=c_lt_01,10,0,0
+1784594099245,77,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-10,text,true,,455841,408,10,10,http://localhost:4000/api/tasks?courseId=c_lt_01,13,0,0
+1784594099246,85,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-6,text,true,,4555848,391,10,10,http://localhost:4000/api/tasks,75,0,0
+1784594099302,85,1 POST login,200,OK,Assn_3 Light Load Test 1-9,text,true,,580,466,10,10,http://localhost:4000/api/auth/login,85,0,0
+1784594099264,192,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-5,text,true,,4555848,391,10,10,http://localhost:4000/api/tasks,186,0,0
+1784594099340,117,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-7,text,true,,455841,408,10,10,http://localhost:4000/api/tasks?courseId=c_lt_01,117,0,0
+1784594099355,170,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-1,text,true,,4555848,391,10,10,http://localhost:4000/api/tasks,165,0,0
+1784594099523,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-2,text,true,,1355,393,10,10,http://localhost:4000/api/courses,2,0,0
+1784594099590,3,4 GET courses,200,OK,Assn_3 Light Load Test 1-4,text,true,,1355,393,10,10,http://localhost:4000/api/courses,3,0,0
+1784594099676,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-3,text,true,,1355,393,10,10,http://localhost:4000/api/courses,2,0,0
+1784594099700,91,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-8,text,true,,4555848,391,10,10,http://localhost:4000/api/tasks,86,0,0
+1784594099836,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-6,text,true,,1355,393,10,10,http://localhost:4000/api/courses,2,0,0
+1784594099827,77,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-10,text,true,,4555848,391,10,10,http://localhost:4000/api/tasks,72,0,0
+1784594099893,15,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-9,text,true,,455841,408,10,10,http://localhost:4000/api/tasks?courseId=c_lt_01,15,0,0
+1784594099961,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-5,text,true,,1355,393,10,10,http://localhost:4000/api/courses,2,0,0
+1784594100030,4,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-2,text,true,,227882,1588,10,10,http://localhost:4173/,1,0,0
+1784594100030,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-2,text,true,,699,382,10,10,http://localhost:4173/,1,0,0
+1784594100032,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-2,text,true,,9791,393,10,10,http://localhost:4173/favicon.svg,0,0,0
+1784594100032,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-2,text,true,,209282,406,10,10,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594100033,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-2,text,true,,8110,407,10,10,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594100030,6,4 GET courses,200,OK,Assn_3 Light Load Test 1-1,text,true,,1355,393,10,10,http://localhost:4000/api/courses,6,0,0
+1784594099961,82,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-7,text,true,,4555848,391,10,10,http://localhost:4000/api/tasks,72,0,0
+1784594100096,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-4,text,true,,227882,1588,10,10,http://localhost:4173/,1,0,0
+1784594100096,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-4,text,true,,699,382,10,10,http://localhost:4173/,1,0,0
+1784594100097,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-4,text,true,,9791,393,10,10,http://localhost:4173/favicon.svg,1,0,0
+1784594100098,0,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-4,text,true,,209282,406,10,10,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594100098,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-4,text,true,,8110,407,10,10,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594100183,4,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-3,text,true,,227882,1588,10,10,http://localhost:4173/,1,0,0
+1784594100183,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-3,text,true,,699,382,10,10,http://localhost:4173/,1,0,0
+1784594100185,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-3,text,true,,9791,393,10,10,http://localhost:4173/favicon.svg,0,0,0
+1784594100185,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-3,text,true,,209282,406,10,10,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594100186,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-3,text,true,,8110,407,10,10,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594100296,6,4 GET courses,200,OK,Assn_3 Light Load Test 1-8,text,true,,1355,393,10,10,http://localhost:4000/api/courses,6,0,0
+1784594100344,14,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-6,text,true,,227882,1588,10,10,http://localhost:4173/,2,0,0
+1784594100344,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-6,text,true,,699,382,10,10,http://localhost:4173/,2,0,0
+1784594100347,4,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-6,text,true,,9791,393,10,10,http://localhost:4173/favicon.svg,4,0,0
+1784594100352,4,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-6,text,true,,209282,406,10,10,http://localhost:4173/assets/index-KCpxvetg.js,2,0,0
+1784594100356,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-6,text,true,,8110,407,10,10,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594100410,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-10,text,true,,1355,393,10,10,http://localhost:4000/api/courses,7,0,0
+1784594100469,2,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-5,text,true,,227882,1588,10,10,http://localhost:4173/,0,0,0
+1784594100469,0,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-5,text,true,,699,382,10,10,http://localhost:4173/,0,0,0
+1784594100470,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-5,text,true,,9791,393,10,10,http://localhost:4173/favicon.svg,0,0,0
+1784594100470,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-5,text,true,,209282,406,10,10,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594100471,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-5,text,true,,8110,407,10,10,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594100413,99,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-9,text,true,,4555848,391,10,10,http://localhost:4000/api/tasks,90,0,0
+1784594100539,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-1,text,true,,227882,1588,10,10,http://localhost:4173/,1,0,0
+1784594100539,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-1,text,true,,699,382,10,10,http://localhost:4173/,1,0,0
+1784594100540,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-1,text,true,,9791,393,10,10,http://localhost:4173/favicon.svg,1,0,0
+1784594100541,0,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-1,text,true,,209282,406,10,10,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594100541,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-1,text,true,,8110,407,10,10,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594100539,61,1 POST login,200,OK,Assn_3 Light Load Test 1-2,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,61,0,0
+1784594100548,57,4 GET courses,200,OK,Assn_3 Light Load Test 1-7,text,true,,1355,393,9,9,http://localhost:4000/api/courses,57,0,0
+1784594100604,61,1 POST login,200,OK,Assn_3 Light Load Test 1-4,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,61,0,0
+1784594100692,59,1 POST login,200,OK,Assn_3 Light Load Test 1-3,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,59,0,0
+1784594100808,2,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-8,text,true,,227882,1588,9,9,http://localhost:4173/,1,0,0
+1784594100808,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-8,text,true,,699,382,9,9,http://localhost:4173/,1,0,0
+1784594100809,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-8,text,true,,9791,393,9,9,http://localhost:4173/favicon.svg,0,0,0
+1784594100809,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-8,text,true,,209282,406,9,9,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594100810,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-8,text,true,,8110,407,9,9,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594100858,64,1 POST login,200,OK,Assn_3 Light Load Test 1-6,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,64,0,0
+1784594100921,2,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-10,text,true,,227882,1588,9,9,http://localhost:4173/,1,0,1
+1784594100921,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-10,text,true,,699,382,9,9,http://localhost:4173/,1,0,1
+1784594100922,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-10,text,true,,9791,393,9,9,http://localhost:4173/favicon.svg,0,0,0
+1784594100923,0,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-10,text,true,,209282,406,9,9,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594100923,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-10,text,true,,8110,407,9,9,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594100972,62,1 POST login,200,OK,Assn_3 Light Load Test 1-5,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,62,0,0
+1784594101017,19,4 GET courses,200,OK,Assn_3 Light Load Test 1-9,text,true,,1355,393,9,9,http://localhost:4000/api/courses,19,0,0
+1784594101110,2,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-7,text,true,,227882,1588,9,9,http://localhost:4173/,1,0,0
+1784594101110,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-7,text,true,,699,382,9,9,http://localhost:4173/,1,0,0
+1784594101111,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-7,text,true,,9791,393,9,9,http://localhost:4173/favicon.svg,0,0,0
+1784594101111,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-7,text,true,,209282,406,9,9,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594101112,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-7,text,true,,8110,407,9,9,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594101105,16,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-2,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,16,0,0
+1784594101168,21,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-4,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594101251,15,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-3,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594101315,68,1 POST login,200,OK,Assn_3 Light Load Test 1-8,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,68,0,0
+1784594101427,14,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-6,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594101432,70,1 POST login,200,OK,Assn_3 Light Load Test 1-10,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,70,0,0
+1784594101537,5,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-9,text,true,,227882,1588,9,9,http://localhost:4173/,2,0,0
+1784594101537,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-9,text,true,,699,382,9,9,http://localhost:4173/,2,0,0
+1784594101540,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-9,text,true,,9791,393,9,9,http://localhost:4173/favicon.svg,0,0,0
+1784594101540,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-9,text,true,,209282,406,9,9,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594101541,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-9,text,true,,8110,407,9,9,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594101536,12,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-5,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,12,0,0
+1784594101618,87,1 POST login,200,OK,Assn_3 Light Load Test 1-7,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,87,0,0
+1784594101626,178,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-2,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,168,0,0
+1784594101690,178,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-4,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,172,0,0
+1784594101772,163,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-3,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,155,0,0
+1784594101889,51,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-8,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,51,0,0
+1784594101947,75,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-6,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,71,0,0
+1784594102005,25,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-10,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,25,0,0
+1784594102049,61,1 POST login,200,OK,Assn_3 Light Load Test 1-9,text,true,,580,466,9,9,http://localhost:4000/api/auth/login,61,0,0
+1784594102049,136,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-5,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,124,0,0
+1784594102211,15,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-7,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,15,0,0
+1784594102311,3,4 GET courses,200,OK,Assn_3 Light Load Test 1-2,text,true,,1355,393,9,9,http://localhost:4000/api/courses,3,0,0
+1784594102374,4,4 GET courses,200,OK,Assn_3 Light Load Test 1-4,text,true,,1355,393,9,9,http://localhost:4000/api/courses,4,0,0
+1784594102440,5,4 GET courses,200,OK,Assn_3 Light Load Test 1-3,text,true,,1355,393,9,9,http://localhost:4000/api/courses,5,0,0
+1784594102528,27,4 GET courses,200,OK,Assn_3 Light Load Test 1-6,text,true,,1355,393,9,9,http://localhost:4000/api/courses,27,0,0
+1784594102446,110,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-8,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,103,0,0
+1784594102535,97,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-10,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,92,0,0
+1784594102616,20,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-9,text,true,,455841,408,9,9,http://localhost:4000/api/tasks?courseId=c_lt_01,20,0,0
+1784594102690,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-5,text,true,,1355,393,9,9,http://localhost:4000/api/courses,2,0,0
+1784594102729,81,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-7,text,true,,4555848,391,9,9,http://localhost:4000/api/tasks,74,0,0
+1784594102819,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-2,text,true,,227882,1588,9,9,http://localhost:4173/,1,0,0
+1784594102819,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-2,text,true,,699,382,9,9,http://localhost:4173/,1,0,0
+1784594102820,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-2,text,true,,9791,393,9,9,http://localhost:4173/favicon.svg,1,0,0
+1784594102821,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-2,text,true,,209282,406,9,9,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594102822,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-2,text,true,,8110,407,9,9,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594102883,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-4,text,true,,227882,1588,8,8,http://localhost:4173/,1,0,0
+1784594102883,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-4,text,true,,699,382,8,8,http://localhost:4173/,1,0,0
+1784594102884,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-4,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,1,0,0
+1784594102885,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-4,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594102886,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-4,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594102951,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-3,text,true,,227882,1588,8,8,http://localhost:4173/,0,0,0
+1784594102951,0,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-3,text,true,,699,382,8,8,http://localhost:4173/,0,0,0
+1784594102952,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-3,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,0,0,0
+1784594102952,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-3,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594102953,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-3,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594103061,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-8,text,true,,1355,393,8,8,http://localhost:4000/api/courses,7,0,0
+1784594103060,11,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-6,text,true,,227882,1588,8,8,http://localhost:4173/,3,0,0
+1784594103060,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-6,text,true,,699,382,8,8,http://localhost:4173/,3,0,0
+1784594103064,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-6,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,2,0,0
+1784594103066,3,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-6,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,2,0,0
+1784594103069,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-6,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594103137,6,4 GET courses,200,OK,Assn_3 Light Load Test 1-10,text,true,,1355,393,8,8,http://localhost:4000/api/courses,6,0,0
+1784594103198,2,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-5,text,true,,227882,1588,8,8,http://localhost:4173/,0,0,0
+1784594103198,0,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-5,text,true,,699,382,8,8,http://localhost:4173/,0,0,0
+1784594103199,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-5,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,0,0,0
+1784594103199,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-5,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594103200,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-5,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594103142,97,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-9,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,88,0,0
+1784594103315,3,4 GET courses,200,OK,Assn_3 Light Load Test 1-7,text,true,,1355,393,8,8,http://localhost:4000/api/courses,3,0,0
+1784594103392,78,1 POST login,200,OK,Assn_3 Light Load Test 1-4,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,78,0,0
+1784594103459,69,1 POST login,200,OK,Assn_3 Light Load Test 1-3,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,69,0,0
+1784594103573,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-8,text,true,,227882,1588,8,8,http://localhost:4173/,1,0,0
+1784594103573,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-8,text,true,,699,382,8,8,http://localhost:4173/,1,0,0
+1784594103574,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-8,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,1,0,0
+1784594103575,0,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-8,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594103575,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-8,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594103576,58,1 POST login,200,OK,Assn_3 Light Load Test 1-6,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,58,0,0
+1784594103649,4,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-10,text,true,,227882,1588,8,8,http://localhost:4173/,2,0,0
+1784594103649,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-10,text,true,,699,382,8,8,http://localhost:4173/,2,0,0
+1784594103652,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-10,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,0,0,0
+1784594103652,0,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-10,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594103652,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-10,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594103705,64,1 POST login,200,OK,Assn_3 Light Load Test 1-5,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,64,0,0
+1784594103744,26,4 GET courses,200,OK,Assn_3 Light Load Test 1-9,text,true,,1355,393,8,8,http://localhost:4000/api/courses,26,0,0
+1784594103823,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-7,text,true,,227882,1588,8,8,http://localhost:4173/,1,0,0
+1784594103823,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-7,text,true,,699,382,8,8,http://localhost:4173/,1,0,0
+1784594103824,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-7,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,1,0,0
+1784594103825,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-7,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594103826,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-7,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594103976,28,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-4,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,27,0,0
+1784594104034,18,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-3,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,18,0,0
+1784594104081,74,1 POST login,200,OK,Assn_3 Light Load Test 1-8,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,74,0,0
+1784594104158,57,1 POST login,200,OK,Assn_3 Light Load Test 1-10,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,57,0,0
+1784594104139,82,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-6,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,82,0,0
+1784594104276,2,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-9,text,true,,227882,1588,8,8,http://localhost:4173/,0,0,0
+1784594104276,0,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-9,text,true,,699,382,8,8,http://localhost:4173/,0,0,0
+1784594104276,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-9,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,1,0,0
+1784594104277,0,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-9,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594104277,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-9,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594104274,15,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-5,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594104332,66,1 POST login,200,OK,Assn_3 Light Load Test 1-7,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,66,0,0
+1784594104509,88,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-4,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,83,0,0
+1784594104556,108,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-3,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,99,0,0
+1784594104656,9,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-8,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,8,0,0
+1784594104721,15,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-10,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,15,0,0
+1784594104727,73,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-6,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,69,0,0
+1784594104783,73,1 POST login,200,OK,Assn_3 Light Load Test 1-9,text,true,,580,466,8,8,http://localhost:4000/api/auth/login,73,0,0
+1784594104794,124,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-5,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,120,0,0
+1784594104903,26,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-7,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,25,0,0
+1784594105103,5,4 GET courses,200,OK,Assn_3 Light Load Test 1-4,text,true,,1355,393,8,8,http://localhost:4000/api/courses,5,0,0
+1784594105170,3,4 GET courses,200,OK,Assn_3 Light Load Test 1-3,text,true,,1355,393,8,8,http://localhost:4000/api/courses,3,0,0
+1784594105170,87,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-8,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,82,0,0
+1784594105305,17,4 GET courses,200,OK,Assn_3 Light Load Test 1-6,text,true,,1355,393,8,8,http://localhost:4000/api/courses,17,0,0
+1784594105241,90,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-10,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,78,0,0
+1784594105361,12,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-9,text,true,,455841,408,8,8,http://localhost:4000/api/tasks?courseId=c_lt_01,10,0,0
+1784594105419,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-5,text,true,,1355,393,8,8,http://localhost:4000/api/courses,2,0,0
+1784594105434,130,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-7,text,true,,4555848,391,8,8,http://localhost:4000/api/tasks,116,0,0
+1784594105612,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-4,text,true,,227882,1588,8,8,http://localhost:4173/,1,0,0
+1784594105612,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-4,text,true,,699,382,8,8,http://localhost:4173/,1,0,0
+1784594105614,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-4,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,0,0,0
+1784594105614,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-4,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594105615,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-4,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594105677,2,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-3,text,true,,227882,1588,8,8,http://localhost:4173/,1,0,0
+1784594105677,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-3,text,true,,699,382,8,8,http://localhost:4173/,1,0,0
+1784594105678,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-3,text,true,,9791,393,8,8,http://localhost:4173/favicon.svg,0,0,0
+1784594105678,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-3,text,true,,209282,406,8,8,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594105679,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-3,text,true,,8110,407,8,8,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594105760,3,4 GET courses,200,OK,Assn_3 Light Load Test 1-8,text,true,,1355,393,7,7,http://localhost:4000/api/courses,3,0,0
+1784594105827,6,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-6,text,true,,227882,1588,7,7,http://localhost:4173/,2,0,0
+1784594105827,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-6,text,true,,699,382,7,7,http://localhost:4173/,2,0,0
+1784594105830,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-6,text,true,,9791,393,7,7,http://localhost:4173/favicon.svg,1,0,0
+1784594105831,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-6,text,true,,209282,406,7,7,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594105832,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-6,text,true,,8110,407,7,7,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594105836,4,4 GET courses,200,OK,Assn_3 Light Load Test 1-10,text,true,,1355,393,7,7,http://localhost:4000/api/courses,4,0,0
+1784594105926,4,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-5,text,true,,227882,1588,7,7,http://localhost:4173/,1,0,0
+1784594105926,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-5,text,true,,699,382,7,7,http://localhost:4173/,1,0,0
+1784594105927,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-5,text,true,,9791,393,7,7,http://localhost:4173/favicon.svg,2,0,0
+1784594105929,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-5,text,true,,209282,406,7,7,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594105930,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-5,text,true,,8110,407,7,7,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594105879,112,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-9,text,true,,4555848,391,7,7,http://localhost:4000/api/tasks,106,0,0
+1784594106069,4,4 GET courses,200,OK,Assn_3 Light Load Test 1-7,text,true,,1355,393,7,7,http://localhost:4000/api/courses,4,0,0
+1784594106120,73,1 POST login,200,OK,Assn_3 Light Load Test 1-4,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,73,0,0
+1784594106265,10,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-8,text,true,,227882,1588,7,7,http://localhost:4173/,5,0,0
+1784594106265,5,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-8,text,true,,699,382,7,7,http://localhost:4173/,5,0,0
+1784594106271,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-8,text,true,,9791,393,7,7,http://localhost:4173/favicon.svg,1,0,0
+1784594106272,3,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-8,text,true,,209282,406,7,7,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594106275,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-8,text,true,,8110,407,7,7,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594106345,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-10,text,true,,227882,1588,7,7,http://localhost:4173/,1,0,0
+1784594106345,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-10,text,true,,699,382,7,7,http://localhost:4173/,1,0,0
+1784594106346,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-10,text,true,,9791,393,7,7,http://localhost:4173/favicon.svg,1,0,0
+1784594106347,0,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-10,text,true,,209282,406,7,7,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594106347,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-10,text,true,,8110,407,7,7,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594106339,62,1 POST login,200,OK,Assn_3 Light Load Test 1-6,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,62,0,0
+1784594106435,59,1 POST login,200,OK,Assn_3 Light Load Test 1-5,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,59,0,0
+1784594106494,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-9,text,true,,1355,393,7,7,http://localhost:4000/api/courses,2,0,0
+1784594106578,6,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-7,text,true,,227882,1588,7,7,http://localhost:4173/,1,0,0
+1784594106578,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-7,text,true,,699,382,7,7,http://localhost:4173/,1,0,0
+1784594106579,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-7,text,true,,9791,393,7,7,http://localhost:4173/favicon.svg,0,0,0
+1784594106580,3,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-7,text,true,,209282,406,7,7,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594106583,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-7,text,true,,8110,407,7,7,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594106693,24,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-4,text,true,,455841,408,7,7,http://localhost:4000/api/tasks?courseId=c_lt_01,23,0,0
+1784594106780,87,1 POST login,200,OK,Assn_3 Light Load Test 1-8,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,87,0,0
+1784594106852,73,1 POST login,200,OK,Assn_3 Light Load Test 1-10,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,73,0,0
+1784594106906,32,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-6,text,true,,455841,408,7,7,http://localhost:4000/api/tasks?courseId=c_lt_01,32,0,0
+1784594107000,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-9,text,true,,227882,1588,7,7,http://localhost:4173/,1,0,0
+1784594107000,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-9,text,true,,699,382,7,7,http://localhost:4173/,1,0,0
+1784594107001,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-9,text,true,,9791,393,7,7,http://localhost:4173/favicon.svg,1,0,0
+1784594107002,0,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-9,text,true,,209282,406,7,7,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594107003,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-9,text,true,,8110,407,7,7,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594106998,14,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-5,text,true,,455841,408,7,7,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594107088,76,1 POST login,200,OK,Assn_3 Light Load Test 1-7,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,76,0,0
+1784594107221,86,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-4,text,true,,4555848,391,7,7,http://localhost:4000/api/tasks,77,0,0
+1784594107373,14,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-8,text,true,,455841,408,7,7,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594107430,16,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-10,text,true,,455841,408,7,7,http://localhost:4000/api/tasks?courseId=c_lt_01,16,0,0
+1784594107443,97,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-6,text,true,,4555848,391,7,7,http://localhost:4000/api/tasks,88,0,0
+1784594107507,85,1 POST login,200,OK,Assn_3 Light Load Test 1-9,text,true,,580,466,7,7,http://localhost:4000/api/auth/login,85,0,0
+1784594107517,151,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-5,text,true,,4555848,391,7,7,http://localhost:4000/api/tasks,138,0,0
+1784594107670,15,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-7,text,true,,455841,408,7,7,http://localhost:4000/api/tasks?courseId=c_lt_01,15,0,0
+1784594107813,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-4,text,true,,1355,393,7,7,http://localhost:4000/api/courses,2,0,0
+1784594107893,117,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-8,text,true,,4555848,391,7,7,http://localhost:4000/api/tasks,112,0,0
+1784594108046,30,4 GET courses,200,OK,Assn_3 Light Load Test 1-6,text,true,,1355,393,7,7,http://localhost:4000/api/courses,30,0,0
+1784594107951,126,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-10,text,true,,4555848,391,7,7,http://localhost:4000/api/tasks,122,0,0
+1784594108097,11,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-9,text,true,,455841,408,7,7,http://localhost:4000/api/tasks?courseId=c_lt_01,11,0,0
+1784594108173,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-5,text,true,,1355,393,7,7,http://localhost:4000/api/courses,2,0,0
+1784594108187,79,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-7,text,true,,4555848,391,7,7,http://localhost:4000/api/tasks,75,0,0
+1784594108321,2,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-4,text,true,,227882,1588,7,7,http://localhost:4173/,1,0,0
+1784594108321,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-4,text,true,,699,382,7,7,http://localhost:4173/,1,0,0
+1784594108322,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-4,text,true,,9791,393,7,7,http://localhost:4173/favicon.svg,0,0,0
+1784594108322,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-4,text,true,,209282,406,7,7,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594108323,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-4,text,true,,8110,407,7,7,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594108516,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-8,text,true,,1355,393,6,6,http://localhost:4000/api/courses,7,0,0
+1784594108583,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-10,text,true,,1355,393,6,6,http://localhost:4000/api/courses,7,0,0
+1784594108581,16,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-6,text,true,,227882,1588,6,6,http://localhost:4173/,7,0,0
+1784594108581,7,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-6,text,true,,699,382,6,6,http://localhost:4173/,7,0,0
+1784594108588,3,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-6,text,true,,9791,393,6,6,http://localhost:4173/favicon.svg,3,0,0
+1784594108591,4,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-6,text,true,,209282,406,6,6,http://localhost:4173/assets/index-KCpxvetg.js,3,0,0
+1784594108596,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-6,text,true,,8110,407,6,6,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594108678,4,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-5,text,true,,227882,1588,6,6,http://localhost:4173/,1,0,0
+1784594108678,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-5,text,true,,699,382,6,6,http://localhost:4173/,1,0,0
+1784594108679,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-5,text,true,,9791,393,6,6,http://localhost:4173/favicon.svg,1,0,0
+1784594108680,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-5,text,true,,209282,406,6,6,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594108681,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-5,text,true,,8110,407,6,6,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594108613,112,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-9,text,true,,4555848,391,6,6,http://localhost:4000/api/tasks,100,0,0
+1784594108771,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-7,text,true,,1355,393,6,6,http://localhost:4000/api/courses,2,0,0
+1784594109026,6,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-8,text,true,,227882,1588,6,6,http://localhost:4173/,2,0,0
+1784594109026,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-8,text,true,,699,382,6,6,http://localhost:4173/,2,0,0
+1784594109029,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-8,text,true,,9791,393,6,6,http://localhost:4173/favicon.svg,0,0,0
+1784594109029,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-8,text,true,,209282,406,6,6,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594109031,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-8,text,true,,8110,407,6,6,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594109097,13,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-10,text,true,,227882,1588,6,6,http://localhost:4173/,4,0,0
+1784594109097,4,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-10,text,true,,699,382,6,6,http://localhost:4173/,4,0,0
+1784594109101,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-10,text,true,,9791,393,6,6,http://localhost:4173/favicon.svg,2,0,0
+1784594109104,4,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-10,text,true,,209282,406,6,6,http://localhost:4173/assets/index-KCpxvetg.js,3,0,0
+1784594109108,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-10,text,true,,8110,407,6,6,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594109103,87,1 POST login,200,OK,Assn_3 Light Load Test 1-6,text,true,,580,466,6,6,http://localhost:4000/api/auth/login,87,0,0
+1784594109187,63,1 POST login,200,OK,Assn_3 Light Load Test 1-5,text,true,,580,466,6,6,http://localhost:4000/api/auth/login,63,0,0
+1784594109227,25,4 GET courses,200,OK,Assn_3 Light Load Test 1-9,text,true,,1355,393,6,6,http://localhost:4000/api/courses,25,0,0
+1784594109278,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-7,text,true,,227882,1588,6,6,http://localhost:4173/,1,0,0
+1784594109278,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-7,text,true,,699,382,6,6,http://localhost:4173/,1,0,0
+1784594109280,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-7,text,true,,9791,393,6,6,http://localhost:4173/favicon.svg,0,0,0
+1784594109280,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-7,text,true,,209282,406,6,6,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594109281,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-7,text,true,,8110,407,6,6,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594109538,91,1 POST login,200,OK,Assn_3 Light Load Test 1-8,text,true,,580,466,6,6,http://localhost:4000/api/auth/login,91,0,0
+1784594109611,75,1 POST login,200,OK,Assn_3 Light Load Test 1-10,text,true,,580,466,6,6,http://localhost:4000/api/auth/login,75,0,0
+1784594109696,16,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-6,text,true,,455841,408,6,6,http://localhost:4000/api/tasks?courseId=c_lt_01,16,0,0
+1784594109757,2,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-9,text,true,,227882,1588,6,6,http://localhost:4173/,0,0,0
+1784594109757,0,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-9,text,true,,699,382,6,6,http://localhost:4173/,0,0,0
+1784594109758,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-9,text,true,,9791,393,6,6,http://localhost:4173/favicon.svg,0,0,0
+1784594109758,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-9,text,true,,209282,406,6,6,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594109759,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-9,text,true,,8110,407,6,6,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594109755,15,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-5,text,true,,455841,408,6,6,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594109786,61,1 POST login,200,OK,Assn_3 Light Load Test 1-7,text,true,,580,466,6,6,http://localhost:4000/api/auth/login,61,0,0
+1784594110135,24,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-8,text,true,,455841,408,6,6,http://localhost:4000/api/tasks?courseId=c_lt_01,23,0,0
+1784594110192,24,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-10,text,true,,455841,408,6,6,http://localhost:4000/api/tasks?courseId=c_lt_01,18,0,0
+1784594110218,93,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-6,text,true,,4555848,391,6,6,http://localhost:4000/api/tasks,82,0,0
+1784594110263,98,1 POST login,200,OK,Assn_3 Light Load Test 1-9,text,true,,580,466,6,6,http://localhost:4000/api/auth/login,98,0,0
+1784594110348,83,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-7,text,true,,455841,408,6,6,http://localhost:4000/api/tasks?courseId=c_lt_01,82,0,0
+1784594110275,159,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-5,text,true,,4555848,391,6,6,http://localhost:4000/api/tasks,146,0,0
+1784594110660,107,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-8,text,true,,4555848,391,6,6,http://localhost:4000/api/tasks,102,0,0
+1784594110816,17,4 GET courses,200,OK,Assn_3 Light Load Test 1-6,text,true,,1355,393,6,6,http://localhost:4000/api/courses,17,0,0
+1784594110718,117,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-10,text,true,,4555848,391,6,6,http://localhost:4000/api/tasks,111,0,0
+1784594110866,12,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-9,text,true,,455841,408,6,6,http://localhost:4000/api/tasks?courseId=c_lt_01,12,0,0
+1784594110939,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-5,text,true,,1355,393,6,6,http://localhost:4000/api/courses,2,0,0
+1784594110936,84,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-7,text,true,,4555848,391,6,6,http://localhost:4000/api/tasks,80,0,0
+1784594111273,6,4 GET courses,200,OK,Assn_3 Light Load Test 1-8,text,true,,1355,393,6,6,http://localhost:4000/api/courses,6,0,0
+1784594111338,5,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-6,text,true,,227882,1588,6,6,http://localhost:4173/,2,0,0
+1784594111338,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-6,text,true,,699,382,6,6,http://localhost:4173/,2,0,0
+1784594111340,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-6,text,true,,9791,393,6,6,http://localhost:4173/favicon.svg,1,0,0
+1784594111341,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-6,text,true,,209282,406,6,6,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594111342,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-6,text,true,,8110,407,6,6,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594111339,5,4 GET courses,200,OK,Assn_3 Light Load Test 1-10,text,true,,1355,393,6,6,http://localhost:4000/api/courses,5,0,0
+1784594111446,2,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-5,text,true,,227882,1588,6,6,http://localhost:4173/,1,0,0
+1784594111446,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-5,text,true,,699,382,6,6,http://localhost:4173/,1,0,0
+1784594111447,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-5,text,true,,9791,393,6,6,http://localhost:4173/favicon.svg,0,0,0
+1784594111447,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-5,text,true,,209282,406,6,6,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594111448,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-5,text,true,,8110,407,6,6,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594111384,99,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-9,text,true,,4555848,391,5,5,http://localhost:4000/api/tasks,89,0,0
+1784594111526,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-7,text,true,,1355,393,5,5,http://localhost:4000/api/courses,2,0,0
+1784594111785,4,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-8,text,true,,227882,1588,5,5,http://localhost:4173/,1,0,0
+1784594111785,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-8,text,true,,699,382,5,5,http://localhost:4173/,1,0,0
+1784594111787,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-8,text,true,,9791,393,5,5,http://localhost:4173/favicon.svg,0,0,0
+1784594111787,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-8,text,true,,209282,406,5,5,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594111788,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-8,text,true,,8110,407,5,5,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594111849,11,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-10,text,true,,227882,1588,5,5,http://localhost:4173/,3,0,0
+1784594111849,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-10,text,true,,699,382,5,5,http://localhost:4173/,3,0,0
+1784594111852,3,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-10,text,true,,9791,393,5,5,http://localhost:4173/favicon.svg,3,0,0
+1784594111855,3,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-10,text,true,,209282,406,5,5,http://localhost:4173/assets/index-KCpxvetg.js,2,0,0
+1784594111858,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-10,text,true,,8110,407,5,5,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594111849,90,1 POST login,200,OK,Assn_3 Light Load Test 1-6,text,true,,580,466,5,5,http://localhost:4000/api/auth/login,90,0,0
+1784594111988,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-9,text,true,,1355,393,5,5,http://localhost:4000/api/courses,2,0,0
+1784594112033,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-7,text,true,,227882,1588,5,5,http://localhost:4173/,1,0,0
+1784594112033,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-7,text,true,,699,382,5,5,http://localhost:4173/,1,0,0
+1784594112034,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-7,text,true,,9791,393,5,5,http://localhost:4173/favicon.svg,1,0,0
+1784594112035,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-7,text,true,,209282,406,5,5,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594112036,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-7,text,true,,8110,407,5,5,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594112293,60,1 POST login,200,OK,Assn_3 Light Load Test 1-8,text,true,,580,466,5,5,http://localhost:4000/api/auth/login,60,0,0
+1784594112360,57,1 POST login,200,OK,Assn_3 Light Load Test 1-10,text,true,,580,466,5,5,http://localhost:4000/api/auth/login,57,0,0
+1784594112441,14,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-6,text,true,,455841,408,5,5,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594112496,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-9,text,true,,227882,1588,5,5,http://localhost:4173/,1,0,0
+1784594112496,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-9,text,true,,699,382,5,5,http://localhost:4173/,1,0,0
+1784594112497,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-9,text,true,,9791,393,5,5,http://localhost:4173/favicon.svg,1,0,0
+1784594112498,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-9,text,true,,209282,406,5,5,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594112499,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-9,text,true,,8110,407,5,5,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594112542,71,1 POST login,200,OK,Assn_3 Light Load Test 1-7,text,true,,580,466,5,5,http://localhost:4000/api/auth/login,71,0,0
+1784594112859,29,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-8,text,true,,455841,408,5,5,http://localhost:4000/api/tasks?courseId=c_lt_01,28,0,0
+1784594112922,30,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-10,text,true,,455841,408,5,5,http://localhost:4000/api/tasks?courseId=c_lt_01,29,0,0
+1784594112961,100,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-6,text,true,,4555848,391,5,5,http://localhost:4000/api/tasks,90,0,0
+1784594113005,106,1 POST login,200,OK,Assn_3 Light Load Test 1-9,text,true,,580,466,5,5,http://localhost:4000/api/auth/login,106,0,0
+1784594113118,15,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-7,text,true,,455841,408,5,5,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594113394,119,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-8,text,true,,4555848,391,5,5,http://localhost:4000/api/tasks,109,0,0
+1784594113566,9,4 GET courses,200,OK,Assn_3 Light Load Test 1-6,text,true,,1355,393,5,5,http://localhost:4000/api/courses,9,0,0
+1784594113457,120,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-10,text,true,,4555848,391,5,5,http://localhost:4000/api/tasks,114,0,0
+1784594113616,14,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-9,text,true,,455841,408,5,5,http://localhost:4000/api/tasks?courseId=c_lt_01,14,0,0
+1784594113638,78,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-7,text,true,,4555848,391,5,5,http://localhost:4000/api/tasks,72,0,0
+1784594114019,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-8,text,true,,1355,393,5,5,http://localhost:4000/api/courses,7,0,0
+1784594114082,6,4 GET courses,200,OK,Assn_3 Light Load Test 1-10,text,true,,1355,393,5,5,http://localhost:4000/api/courses,6,0,0
+1784594114081,22,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-6,text,true,,227882,1588,5,5,http://localhost:4173/,8,0,0
+1784594114081,8,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-6,text,true,,699,382,5,5,http://localhost:4173/,8,0,0
+1784594114094,6,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-6,text,true,,9791,393,5,5,http://localhost:4173/favicon.svg,6,0,0
+1784594114100,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-6,text,true,,209282,406,5,5,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594114102,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-6,text,true,,8110,407,5,5,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594114221,2,4 GET courses,200,OK,Assn_3 Light Load Test 1-7,text,true,,1355,393,4,4,http://localhost:4000/api/courses,2,0,0
+1784594114131,97,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-9,text,true,,4555848,391,4,4,http://localhost:4000/api/tasks,89,0,0
+1784594114531,10,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-8,text,true,,227882,1588,4,4,http://localhost:4173/,4,0,0
+1784594114531,4,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-8,text,true,,699,382,4,4,http://localhost:4173/,4,0,0
+1784594114536,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-8,text,true,,9791,393,4,4,http://localhost:4173/favicon.svg,1,0,0
+1784594114538,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-8,text,true,,209282,406,4,4,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594114540,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-8,text,true,,8110,407,4,4,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594114590,31,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-10,text,true,,227882,1588,4,4,http://localhost:4173/,2,0,0
+1784594114590,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-10,text,true,,699,382,4,4,http://localhost:4173/,2,0,0
+1784594114593,16,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-10,text,true,,9791,393,4,4,http://localhost:4173/favicon.svg,16,0,0
+1784594114613,6,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-10,text,true,,209282,406,4,4,http://localhost:4173/assets/index-KCpxvetg.js,3,0,0
+1784594114619,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-10,text,true,,8110,407,4,4,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594114729,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-9,text,true,,1355,393,4,4,http://localhost:4000/api/courses,7,0,0
+1784594114729,8,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-7,text,true,,227882,1588,4,4,http://localhost:4173/,2,0,0
+1784594114729,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-7,text,true,,699,382,4,4,http://localhost:4173/,2,0,0
+1784594114732,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-7,text,true,,9791,393,4,4,http://localhost:4173/favicon.svg,1,0,0
+1784594114733,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-7,text,true,,209282,406,4,4,http://localhost:4173/assets/index-KCpxvetg.js,2,0,0
+1784594114735,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-7,text,true,,8110,407,4,4,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594115047,92,1 POST login,200,OK,Assn_3 Light Load Test 1-8,text,true,,580,466,4,4,http://localhost:4000/api/auth/login,92,0,0
+1784594115127,69,1 POST login,200,OK,Assn_3 Light Load Test 1-10,text,true,,580,466,4,4,http://localhost:4000/api/auth/login,69,0,0
+1784594115241,3,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-9,text,true,,227882,1588,4,4,http://localhost:4173/,1,0,0
+1784594115241,1,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-9,text,true,,699,382,4,4,http://localhost:4173/,1,0,0
+1784594115242,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-9,text,true,,9791,393,4,4,http://localhost:4173/favicon.svg,1,0,0
+1784594115243,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-9,text,true,,209282,406,4,4,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594115244,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-9,text,true,,8110,407,4,4,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594115241,60,1 POST login,200,OK,Assn_3 Light Load Test 1-7,text,true,,580,466,4,4,http://localhost:4000/api/auth/login,60,0,0
+1784594115644,26,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-8,text,true,,455841,408,4,4,http://localhost:4000/api/tasks?courseId=c_lt_01,26,0,0
+1784594115699,19,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-10,text,true,,455841,408,4,4,http://localhost:4000/api/tasks?courseId=c_lt_01,18,0,0
+1784594115749,74,1 POST login,200,OK,Assn_3 Light Load Test 1-9,text,true,,580,466,4,4,http://localhost:4000/api/auth/login,74,0,0
+1784594115806,32,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-7,text,true,,455841,408,4,4,http://localhost:4000/api/tasks?courseId=c_lt_01,31,0,0
+1784594116176,89,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-8,text,true,,4555848,391,4,4,http://localhost:4000/api/tasks,83,0,0
+1784594116326,22,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-9,text,true,,455841,408,4,4,http://localhost:4000/api/tasks?courseId=c_lt_01,20,0,0
+1784594116223,129,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-10,text,true,,4555848,391,4,4,http://localhost:4000/api/tasks,108,0,0
+1784594116338,79,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-7,text,true,,4555848,391,4,4,http://localhost:4000/api/tasks,74,0,0
+1784594116770,8,4 GET courses,200,OK,Assn_3 Light Load Test 1-8,text,true,,1355,393,4,4,http://localhost:4000/api/courses,8,0,0
+1784594116857,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-10,text,true,,1355,393,4,4,http://localhost:4000/api/courses,7,0,0
+1784594116923,33,4 GET courses,200,OK,Assn_3 Light Load Test 1-7,text,true,,1355,393,4,4,http://localhost:4000/api/courses,33,0,0
+1784594116853,104,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-9,text,true,,4555848,391,4,4,http://localhost:4000/api/tasks,99,0,0
+1784594117285,18,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-8,text,true,,227882,1588,4,4,http://localhost:4173/,8,0,0
+1784594117285,8,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-8,text,true,,699,382,4,4,http://localhost:4173/,8,0,0
+1784594117297,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-8,text,true,,9791,393,4,4,http://localhost:4173/favicon.svg,2,0,0
+1784594117299,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-8,text,true,,209282,406,4,4,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594117301,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-8,text,true,,8110,407,4,4,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594117370,8,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-10,text,true,,227882,1588,4,4,http://localhost:4173/,2,0,0
+1784594117370,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-10,text,true,,699,382,4,4,http://localhost:4173/,2,0,0
+1784594117372,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-10,text,true,,9791,393,4,4,http://localhost:4173/favicon.svg,2,0,0
+1784594117374,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-10,text,true,,209282,406,4,4,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594117377,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-10,text,true,,8110,407,4,4,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594117462,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-9,text,true,,1355,393,4,4,http://localhost:4000/api/courses,7,0,0
+1784594117461,12,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-7,text,true,,227882,1588,4,4,http://localhost:4173/,3,0,0
+1784594117461,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-7,text,true,,699,382,4,4,http://localhost:4173/,3,0,0
+1784594117465,3,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-7,text,true,,9791,393,4,4,http://localhost:4173/favicon.svg,3,0,0
+1784594117468,4,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-7,text,true,,209282,406,4,4,http://localhost:4173/assets/index-KCpxvetg.js,3,0,0
+1784594117472,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-7,text,true,,8110,407,4,4,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
+1784594117809,79,1 POST login,200,OK,Assn_3 Light Load Test 1-8,text,true,,580,466,3,3,http://localhost:4000/api/auth/login,79,0,0
+1784594117883,61,1 POST login,200,OK,Assn_3 Light Load Test 1-10,text,true,,580,466,3,3,http://localhost:4000/api/auth/login,61,0,0
+1784594117971,2,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-9,text,true,,227882,1588,3,3,http://localhost:4173/,0,0,0
+1784594117971,0,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-9,text,true,,699,382,3,3,http://localhost:4173/,0,0,0
+1784594117972,0,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-9,text,true,,9791,393,3,3,http://localhost:4173/favicon.svg,0,0,0
+1784594117972,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-9,text,true,,209282,406,3,3,http://localhost:4173/assets/index-KCpxvetg.js,0,0,0
+1784594117973,0,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-9,text,true,,8110,407,3,3,http://localhost:4173/assets/index-Czwtuh8k.css,0,0,0
+1784594118395,38,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-8,text,true,,455841,408,3,3,http://localhost:4000/api/tasks?courseId=c_lt_01,37,0,0
+1784594118449,20,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-10,text,true,,455841,408,3,3,http://localhost:4000/api/tasks?courseId=c_lt_01,20,0,0
+1784594118478,73,1 POST login,200,OK,Assn_3 Light Load Test 1-9,text,true,,580,466,3,3,http://localhost:4000/api/auth/login,73,0,0
+1784594118939,119,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-8,text,true,,4555848,391,3,3,http://localhost:4000/api/tasks,115,0,0
+1784594119056,27,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-9,text,true,,455841,408,3,3,http://localhost:4000/api/tasks?courseId=c_lt_01,27,0,0
+1784594118970,166,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-10,text,true,,4555848,391,3,3,http://localhost:4000/api/tasks,155,0,0
+1784594119564,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-8,text,true,,1355,393,3,3,http://localhost:4000/api/courses,7,0,0
+1784594119642,53,4 GET courses,200,OK,Assn_3 Light Load Test 1-10,text,true,,1355,393,3,3,http://localhost:4000/api/courses,53,0,0
+1784594119589,107,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-9,text,true,,4555848,391,3,3,http://localhost:4000/api/tasks,101,0,0
+1784594120075,11,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-8,text,true,,227882,1588,3,3,http://localhost:4173/,3,0,0
+1784594120075,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-8,text,true,,699,382,3,3,http://localhost:4173/,3,0,0
+1784594120079,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-8,text,true,,9791,393,3,3,http://localhost:4173/favicon.svg,2,0,0
+1784594120081,3,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-8,text,true,,209282,406,3,3,http://localhost:4173/assets/index-KCpxvetg.js,2,0,0
+1784594120084,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-8,text,true,,8110,407,3,3,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594120201,7,4 GET courses,200,OK,Assn_3 Light Load Test 1-9,text,true,,1355,393,2,2,http://localhost:4000/api/courses,7,0,0
+1784594120200,13,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-10,text,true,,227882,1588,2,2,http://localhost:4173/,3,0,0
+1784594120200,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-10,text,true,,699,382,2,2,http://localhost:4173/,3,0,0
+1784594120204,3,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-10,text,true,,9791,393,2,2,http://localhost:4173/favicon.svg,3,0,0
+1784594120208,3,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-10,text,true,,209282,406,2,2,http://localhost:4173/assets/index-KCpxvetg.js,2,0,0
+1784594120211,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-10,text,true,,8110,407,2,2,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594120713,11,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-9,text,true,,227882,1588,2,2,http://localhost:4173/,2,0,0
+1784594120713,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-9,text,true,,699,382,2,2,http://localhost:4173/,2,0,0
+1784594120717,3,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-9,text,true,,9791,393,2,2,http://localhost:4173/favicon.svg,3,0,0
+1784594120720,2,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-9,text,true,,209282,406,2,2,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594120722,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-9,text,true,,8110,407,2,2,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594120715,90,1 POST login,200,OK,Assn_3 Light Load Test 1-10,text,true,,580,466,2,2,http://localhost:4000/api/auth/login,90,0,0
+1784594121225,73,1 POST login,200,OK,Assn_3 Light Load Test 1-9,text,true,,580,466,2,2,http://localhost:4000/api/auth/login,73,0,0
+1784594121309,15,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-10,text,true,,455841,408,2,2,http://localhost:4000/api/tasks?courseId=c_lt_01,15,0,0
+1784594121805,24,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-9,text,true,,455841,408,2,2,http://localhost:4000/api/tasks?courseId=c_lt_01,23,0,0
+1784594121828,90,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-10,text,true,,4555848,391,2,2,http://localhost:4000/api/tasks,80,0,0
+1784594122423,16,4 GET courses,200,OK,Assn_3 Light Load Test 1-10,text,true,,1355,393,2,2,http://localhost:4000/api/courses,16,0,0
+1784594122335,109,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-9,text,true,,4555848,391,2,2,http://localhost:4000/api/tasks,101,0,0
+1784594122946,3,4 GET courses,200,OK,Assn_3 Light Load Test 1-9,text,true,,1355,393,2,2,http://localhost:4000/api/courses,3,0,0
+1784594122944,8,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-10,text,true,,227882,1588,2,2,http://localhost:4173/,3,0,0
+1784594122944,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-10,text,true,,699,382,2,2,http://localhost:4173/,3,0,0
+1784594122948,1,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-10,text,true,,9791,393,2,2,http://localhost:4173/favicon.svg,1,0,0
+1784594122949,1,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-10,text,true,,209282,406,2,2,http://localhost:4173/assets/index-KCpxvetg.js,1,0,0
+1784594122950,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-10,text,true,,8110,407,2,2,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594123455,10,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-9,text,true,,227882,1588,2,2,http://localhost:4173/,2,0,0
+1784594123455,2,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-9,text,true,,699,382,2,2,http://localhost:4173/,2,0,0
+1784594123457,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-9,text,true,,9791,393,2,2,http://localhost:4173/favicon.svg,2,0,0
+1784594123459,4,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-9,text,true,,209282,406,2,2,http://localhost:4173/assets/index-KCpxvetg.js,3,0,0
+1784594123463,2,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-9,text,true,,8110,407,2,2,http://localhost:4173/assets/index-Czwtuh8k.css,2,0,0
+1784594123457,91,1 POST login,200,OK,Assn_3 Light Load Test 1-10,text,true,,580,466,1,1,http://localhost:4000/api/auth/login,91,0,0
+1784594124055,67,2 GET tasks by course,200,OK,Assn_3 Light Load Test 1-10,text,true,,455841,408,1,1,http://localhost:4000/api/tasks?courseId=c_lt_01,67,0,0
+1784594124629,119,3 GET all tasks,200,OK,Assn_3 Light Load Test 1-10,text,true,,4555848,391,1,1,http://localhost:4000/api/tasks,114,0,0
+1784594125254,6,4 GET courses,200,OK,Assn_3 Light Load Test 1-10,text,true,,1355,393,1,1,http://localhost:4000/api/courses,6,0,0
+1784594125766,10,5 GET frontend bundle,200,OK,Assn_3 Light Load Test 1-10,text,true,,227882,1588,1,1,http://localhost:4173/,3,0,0
+1784594125766,3,5 GET frontend bundle-0,200,OK,Assn_3 Light Load Test 1-10,text,true,,699,382,1,1,http://localhost:4173/,3,0,0
+1784594125770,2,5 GET frontend bundle-1,200,OK,Assn_3 Light Load Test 1-10,text,true,,9791,393,1,1,http://localhost:4173/favicon.svg,2,0,0
+1784594125772,3,5 GET frontend bundle-2,200,OK,Assn_3 Light Load Test 1-10,text,true,,209282,406,1,1,http://localhost:4173/assets/index-KCpxvetg.js,2,0,0
+1784594125775,1,5 GET frontend bundle-3,200,OK,Assn_3 Light Load Test 1-10,text,true,,8110,407,1,1,http://localhost:4173/assets/index-Czwtuh8k.css,1,0,0
