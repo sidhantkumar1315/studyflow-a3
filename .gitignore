@@ -9,3 +9,8 @@ dist/
 
 # macOS junk
 .DS_Store
+
+# JMeter run logs
+jmeter.log
+
+jmeter/dashboard_*/
