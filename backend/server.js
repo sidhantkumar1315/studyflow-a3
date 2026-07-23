@@ -29,6 +29,10 @@ const pool = new Pool({
 
 const genId = (prefix) => `${prefix}_${crypto.randomBytes(6).toString("hex")}`;
 
+// Server-side optimization #2: simple in-memory cache for GET responses.
+// Key = user id + the request URL, so "/api/tasks" and "/api/tasks?courseId=X" are stored as separate entries.
+const cache = new Map();
+
 function sendError(res, status, code, message) {
   return res.status(status).json({ error: { code, message } });
 }
@@ -154,12 +158,18 @@ app.post("/api/auth/login", async (req, res) => {
 
 //GET /api/courses (protected) — list the logged-in user's courses
 app.get("/api/courses", auth, async (req, res) => {
+  // Cache: return the saved copy of this exact request if we have one.
+  const cacheKey = req.user.sub + ":" + req.originalUrl;
+  const cached = cache.get(cacheKey);
+  if (cached) return res.json(cached);
   try {
     const result = await pool.query(
       "SELECT * FROM courses WHERE user_id = $1 ORDER BY created_at DESC",
       [req.user.sub]
     );
-    res.json({ courses: result.rows.map(formatCourse) });
+    const payload = { courses: result.rows.map(formatCourse) };
+    cache.set(cacheKey, payload); // save for next time
+    res.json(payload);
   } catch (e) {
     console.error(e);
     return sendError(res, 500, "SERVER_ERROR", "Unexpected backend failure");
@@ -185,6 +195,7 @@ app.post("/api/courses", auth, async (req, res) => {
        RETURNING *`,
       [genId("c"), req.user.sub, d.courseCode, d.title]
     );
+    cache.clear(); // a new course changes what GET returns — drop stale cache
     res.status(201).json(formatCourse(result.rows[0]));
   } catch (e) {
     console.error(e);
@@ -226,6 +237,7 @@ app.post("/api/tasks", auth, async (req, res) => {
        RETURNING *`,
       [genId("t"), req.user.sub, d.courseId, d.title, d.type || null, d.deadline, d.estimatedHours, d.priority || "medium"]
     );
+    cache.clear(); // a new task changes what GET returns — drop stale cache
     res.status(201).json(formatTask(result.rows[0]));
   } catch (e) {
     console.error(e);
@@ -235,6 +247,12 @@ app.post("/api/tasks", auth, async (req, res) => {
 
 //GET /api/tasks (protected)
 app.get("/api/tasks", auth, async (req, res) => {
+  // Cache: return the saved copy of this exact request (same user + URL) if we
+  // have one, instead of querying the database again.
+  const cacheKey = req.user.sub + ":" + req.originalUrl;
+  const cached = cache.get(cacheKey);
+  if (cached) return res.json(cached);
+
   const { courseId, status, sort } = req.query;
   const params = [req.user.sub];
   let sql = "SELECT * FROM tasks WHERE user_id = $1";
@@ -252,7 +270,9 @@ app.get("/api/tasks", auth, async (req, res) => {
 
   try {
     const result = await pool.query(sql, params);
-    res.json({ tasks: result.rows.map(formatTask) });
+    const payload = { tasks: result.rows.map(formatTask) };
+    cache.set(cacheKey, payload); // save for next time
+    res.json(payload);
   } catch (e) {
     console.error(e);
     return sendError(res, 500, "SERVER_ERROR", "Unexpected backend failure");
