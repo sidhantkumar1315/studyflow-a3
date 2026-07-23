@@ -8,6 +8,7 @@
 require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
+const helmet = require("helmet");
 const { Pool } = require("pg");
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
@@ -15,7 +16,12 @@ const { z } = require("zod");
 const crypto = require("crypto");
 
 const app = express();
-app.use(cors());
+// Security fix #1: helmet sets safe HTTP headers (Content-Security-Policy,
+// X-Frame-Options, X-Content-Type-Options, ...) and hides "X-Powered-By: Express".
+//referred from : https://helmet.js.org/
+app.use(helmet());
+// Security fix #2: scoped CORS — only allow our frontend origin, not "*".
+app.use(cors({ origin: "http://localhost:4173" }));
 app.use(express.json());
 
 const JWT_SECRET = process.env.JWT_SECRET || "dev-secret-change-me";
@@ -277,6 +283,12 @@ app.get("/api/tasks", auth, async (req, res) => {
     console.error(e);
     return sendError(res, 500, "SERVER_ERROR", "Unexpected backend failure");
   }
+});
+
+// Catch-all 404: send our own JSON response so Express's built-in handler
+// doesn't overwrite helmet's security headers (keeps the full CSP on 404s too).
+app.use((req, res) => {
+  sendError(res, 404, "NOT_FOUND", "Route not found");
 });
 
 const PORT = process.env.PORT || 3000;
