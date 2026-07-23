@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useMemo } from 'react'
 import { getCourses, createCourse, getTasks, createTask } from '../api'
 
 function CoursesTasks() {
@@ -67,11 +67,14 @@ function CoursesTasks() {
     }
   }
 
-  // Look up a course code for the task table (tasks only store the course id)
-  function courseCodeFor(courseId) {
-    const course = courses.find((c) => c.id === courseId)
-    return course ? course.courseCode : '—'
-  }
+  // Client optimization #2: memoization (cache frequently accessed data).
+  // Build a courseId -> courseCode lookup map ONCE per courses change, instead
+  // of scanning the whole courses array for every single task row.
+  const courseCodeById = useMemo(() => {
+    const map = {}
+    for (const c of courses) map[c.id] = c.courseCode
+    return map
+  }, [courses])
 
   return (
     <>
@@ -155,7 +158,7 @@ function CoursesTasks() {
                 {tasks.map((t) => (
                   <tr key={t.id}>
                     <td>{t.title}</td>
-                    <td>{courseCodeFor(t.courseId)}</td>
+                    <td>{courseCodeById[t.courseId] || '—'}</td>
                     <td>{new Date(t.deadline).toLocaleDateString()}</td>
                     <td>{t.estimatedHours}</td>
                     <td>{t.priority}</td>
