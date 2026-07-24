@@ -138,7 +138,7 @@
               <connectTime>true</connectTime>
             </value>
           </objProp>
-          <stringProp name="filename">/Users/sidhantkumar/Desktop/CSCI 4177/Assignments/Assn_3/studyflow-a3/jmeter/moderate_load_results.csv</stringProp>
+          <stringProp name="filename">/Users/sidhantkumar/Desktop/CSCI 4177/Assignments/Assn_3/studyflow-a3/jmeter/moderate_load_after_results.csv</stringProp>
         </ResultCollector>
         <hashTree/>
         <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
