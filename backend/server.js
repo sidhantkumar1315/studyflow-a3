@@ -9,6 +9,7 @@ require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
 const helmet = require("helmet");
+const client = require("prom-client");
 const { Pool } = require("pg");
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
@@ -23,6 +24,29 @@ app.use(helmet());
 // Security fix #2: scoped CORS — only allow our frontend origin, not "*".
 app.use(cors({ origin: "http://localhost:4173" }));
 app.use(express.json());
+
+// Monitoring: Prometheus metrics (prom-client)
+//referred from https://github.com/prometheus/client_js
+client.collectDefaultMetrics();
+
+const httpDuration = new client.Histogram({
+  name: "http_request_duration_seconds",
+  help: "Duration of HTTP requests in seconds",
+  labelNames: ["method", "route", "status_code"],
+});
+
+// Time each request; record it when the response finishes.
+app.use((req, res, next) => {
+  const done = httpDuration.startTimer();
+  res.on("finish", () => done({ method: req.method, route: req.path, status_code: res.statusCode }));
+  next();
+});
+
+// Endpoint Prometheus scrapes.
+app.get("/metrics", async (req, res) => {
+  res.set("Content-Type", client.register.contentType);
+  res.end(await client.register.metrics());
+});
 
 const JWT_SECRET = process.env.JWT_SECRET || "dev-secret-change-me";
 
